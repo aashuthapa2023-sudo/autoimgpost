@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-11-28T22:08:59.961911+00:00",
+  "updated_at": "2026-11-28T22:35:54.906047+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122193909068935135",
-      "stage": "content_or_layout",
-      "reason": "Source text or logo remains inside the photo; skipping to preserve the subject",
-      "checked_at": "2026-11-20T13:39:06.996163+00:00",
-      "policy_signature": "07959af165dc14e8",
-      "retry_after": 1795225146.9961812
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "122130851445277454",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-11-28T22:08:59.961911+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1795906439.9619274
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1678249857680338",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 12.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-28T22:35:54.906047+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1795948554.9060655
     }
   ]
 }
