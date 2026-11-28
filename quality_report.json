@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-11-28T15:40:42.048429+00:00",
+  "updated_at": "2026-11-28T16:06:15.881205+00:00",
   "rejections": [
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1617365130194424",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-11-20T11:35:07.217847+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795217707.2178655
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1617154630215474",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-20T11:35:18.204892+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795217718.2049093
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1610344397773547",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 23.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-20T11:35:18.637797+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795217718.6378167
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1580881333905537",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 7.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-20T11:37:33.362307+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795217853.3623269
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1580869177240086",
@@ -14367,15 +14331,6 @@
     },
     {
       "channel_id": "Music Store",
-      "post_id": "1517213663596150",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T01:35:30.744885+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795872930.7448964
-    },
-    {
-      "channel_id": "Music Store",
       "post_id": "1517201470264036",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-11-28T15:40:42.048429+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1795923642.0484447
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1517213663596150",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-28T16:05:03.886488+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1795925103.8865001
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1192819916578595",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-28T16:05:53.496027+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1795925153.4960492
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1678541244317866",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-28T16:06:00.650992+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1795925160.6510105
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1678511407654183",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 3.3 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-28T16:06:06.330719+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1795925166.3307362
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1593454329473473",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-11-28T16:06:15.881205+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1795925175.881224
     }
   ]
 }
