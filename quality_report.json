@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:08:15.260940+00:00",
+  "updated_at": "2026-11-29T22:38:05.927432+00:00",
   "rejections": [
     {
       "channel_id": "Guardians of Liberty",
@@ -15050,42 +15050,6 @@
       "retry_after": 1795988220.408399
     },
     {
-      "channel_id": "Music Store",
-      "post_id": "1506890627968427",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-11-29T10:05:35.974096+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795989935.974116
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519512160032967",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-29T10:05:39.511024+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795989939.5110424
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519490763368440",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-11-29T10:05:42.871064+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795989942.8710816
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1473266478280028",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T10:08:55.615793+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795990135.6158047
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "1473237064949636",
       "stage": "content_or_layout",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-11-29T22:08:15.260940+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796033295.2609596
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1506890627968427",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-29T22:34:57.900753+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796034897.9007735
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519512160032967",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-29T22:35:01.162048+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796034901.1620672
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519490763368440",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-11-29T22:35:04.427384+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796034904.427402
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1473266478280028",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-29T22:38:05.927432+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796035085.9274461
     }
   ]
 }
