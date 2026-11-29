@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:38:55.308001+00:00",
+  "updated_at": "2026-11-29T19:08:50.841654+00:00",
   "rejections": [
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122130838713277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T16:08:44.838598+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795320524.8386073
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122193904472935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T16:09:08.147210+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795320548.1472194
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122130838713277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T16:09:08.159071+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795320548.1590803
-    },
     {
       "channel_id": "Guardians of Liberty",
       "post_id": "122193904472935135",
@@ -14690,15 +14663,6 @@
       "retry_after": 1795973746.2016058
     },
     {
-      "channel_id": "Music Store",
-      "post_id": "1518462706804579",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-29T05:35:49.224013+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795973749.2240305
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1620182223456431",
       "stage": "content_or_layout",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-11-29T18:38:55.308001+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796020735.3080173
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1518462706804579",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-29T19:04:56.103946+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796022296.1039643
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122195584370935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 25.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T19:07:16.431515+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796022436.4315362
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122195584370935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 25.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T19:08:01.531896+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796022481.5319169
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122195584370935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 25.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T19:08:50.841654+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796022530.8416767
     }
   ]
 }
