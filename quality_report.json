@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-11-29T09:38:20.415408+00:00",
+  "updated_at": "2026-11-29T10:09:08.828543+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1508708807779969",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T09:42:36.721467+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795297356.7214751
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1508654644452052",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T09:42:36.734153+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795297356.7341623
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1508626317788218",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-21T09:42:36.746804+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795297356.746812
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1508583397792510",
@@ -14456,69 +14429,6 @@
       "retry_after": 1795945285.1940954
     },
     {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1473266478280028",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T21:43:56.890016+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945436.8900275
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1473237064949636",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T21:44:00.704698+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945440.7047353
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122131643487277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T21:44:04.978152+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945444.97817
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1473168524956490",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 28.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-28T21:44:05.173166+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945445.173185
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1473054578301218",
-      "stage": "source_quality",
-      "reason": "Low resolution: 249x249px (62,001 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-28T21:44:05.298389+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945445.2984061
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122195131172935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-28T21:44:09.530389+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945449.530408
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1472974791642530",
-      "stage": "source_quality",
-      "reason": "Low resolution: 583x474px (276,342 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-28T21:44:09.731554+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795945449.731573
-    },
-    {
       "channel_id": "Music Store",
       "post_id": "1519779070022666",
       "stage": "topic_or_caption",
@@ -18000,6 +17910,96 @@
       "checked_at": "2026-11-29T09:38:20.415408+00:00",
       "policy_signature": "c295b18b43236d9c",
       "retry_after": 1795988300.4154246
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1506890627968427",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-29T10:05:35.974096+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1795989935.974116
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519512160032967",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-29T10:05:39.511024+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1795989939.5110424
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519490763368440",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-11-29T10:05:42.871064+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1795989942.8710816
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1473266478280028",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-29T10:08:55.615793+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990135.6158047
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1473237064949636",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-29T10:08:59.600061+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990139.6000788
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122131643487277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-29T10:09:03.712297+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990143.7123134
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1473168524956490",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 28.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T10:09:03.940164+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990143.9401786
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1473054578301218",
+      "stage": "source_quality",
+      "reason": "Low resolution: 249x249px (62,001 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-11-29T10:09:04.151822+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990144.151837
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122195131172935135",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-11-29T10:09:08.222634+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990148.2226496
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1472974791642530",
+      "stage": "source_quality",
+      "reason": "Low resolution: 583x474px (276,342 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-11-29T10:09:08.828543+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1795990148.8285613
     }
   ]
 }
