@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:37:48.287829+00:00",
+  "updated_at": "2026-11-29T13:04:24.865680+00:00",
   "rejections": [
     {
       "channel_id": "Music Store",
@@ -14394,24 +14394,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1623163296491657",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-11-29T00:34:19.518435+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795955659.5184536
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1627845372479733",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T00:34:29.251707+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795955669.2517273
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1627887429142194",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-11-29T12:37:48.287829+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1795999068.287837
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1623163296491657",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-29T13:04:12.229055+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796000652.2290764
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627845372479733",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T13:04:24.865680+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796000664.8657002
     }
   ]
 }
