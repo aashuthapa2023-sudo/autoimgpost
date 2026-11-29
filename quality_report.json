@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-11-29T00:09:27.922517+00:00",
+  "updated_at": "2026-11-29T00:35:31.980190+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122130809751277454",
-      "stage": "content_or_layout",
-      "reason": "Source text or logo remains inside the photo; skipping to preserve the subject",
-      "checked_at": "2026-11-20T14:37:23.186793+00:00",
-      "policy_signature": "07959af165dc14e8",
-      "retry_after": 1795228643.1868067
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122130763479277454",
-      "stage": "content_or_layout",
-      "reason": "Source text or logo remains inside the photo; skipping to preserve the subject",
-      "checked_at": "2026-11-20T14:37:26.645231+00:00",
-      "policy_signature": "07959af165dc14e8",
-      "retry_after": 1795228646.6452446
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1509519107698939",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-20T15:35:54.055807+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795232154.055823
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1509502874367229",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-11-29T00:09:27.922517+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1795913667.922536
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1623163296491657",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-29T00:34:19.518435+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1795955659.5184536
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627845372479733",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-29T00:34:29.251707+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1795955669.2517273
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1623163296491657",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-29T00:35:31.980190+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1795955731.9802144
     }
   ]
 }
