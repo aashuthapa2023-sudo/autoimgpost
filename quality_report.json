@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-11-30T23:06:48.060992+00:00",
+  "updated_at": "2026-11-30T23:24:32.749787+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1583033230357014",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T01:06:21.808597+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795439181.8086183
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1582972013696469",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T01:06:26.891587+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795439186.891607
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512299604103946",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T01:06:29.418188+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795439189.4182072
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1511985027468737",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T01:06:31.870693+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795439191.8707123
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1532888765377755",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T01:06:36.994233+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795439196.9942567
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1532878102045488",
@@ -15365,15 +15320,6 @@
       "retry_after": 1796078120.0039554
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1627891409141796",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T11:04:36.499264+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796079876.4992747
-    },
-    {
       "channel_id": "Music Store",
       "post_id": "1519490763368440",
       "stage": "content_or_layout",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-11-30T23:06:48.060992+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796123208.06101
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627891409141796",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T23:20:33.869743+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796124033.8697543
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1508736954450461",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.0 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T23:21:12.559330+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796124072.5593572
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1508730454451111",
+      "stage": "content_or_layout",
+      "reason": "Unrecognized source typography overlaps the subject",
+      "checked_at": "2026-11-30T23:21:29.827171+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796124089.827187
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1596192995866273",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T23:22:23.401451+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796124143.4014695
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122195770490935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T23:23:59.464816+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796124239.4648323
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122195770490935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T23:24:32.749787+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796124272.7498024
     }
   ]
 }
