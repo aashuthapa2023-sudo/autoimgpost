@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:08:30.050564+00:00",
+  "updated_at": "2026-11-30T14:38:25.035037+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1582359100424427",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-22T14:35:32.419036+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795401332.4190464
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1510995524217964",
@@ -14682,51 +14673,6 @@
     },
     {
       "channel_id": "US Army Fans AI",
-      "post_id": "1623368456490945",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:39:21.923864+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796045961.9238799
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122131733763277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T02:06:52.887319+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796047612.8873374
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1623219249839199",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T02:06:57.104172+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796047617.1041903
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122195317322935135",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 32.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-30T02:07:00.617554+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796047620.6175745
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122195302544935135",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-30T02:07:04.158051+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796047624.1580663
-    },
-    {
-      "channel_id": "US Army Fans AI",
       "post_id": "122131693467277454",
       "stage": "source_quality",
       "reason": "Low resolution: 410x512px (209,920 pixels; minimum required is 500px short-edge & 350,000px area)",
@@ -14745,48 +14691,12 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122195302544935135",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-30T02:07:38.441808+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796047658.441825
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "122131693467277454",
       "stage": "source_quality",
       "reason": "Low resolution: 410x512px (209,920 pixels; minimum required is 500px short-edge & 350,000px area)",
       "checked_at": "2026-11-30T02:07:38.608218+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796047658.6082287
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520489806601869",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T02:34:37.340115+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796049277.3401327
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1507808291209994",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T02:34:37.353727+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796049277.3537416
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520416036609246",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T02:34:37.366608+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796049277.3666222
     },
     {
       "channel_id": "daily_netflix",
@@ -18000,6 +17910,96 @@
       "checked_at": "2026-11-30T14:08:30.050564+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796090910.050584
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520489806601869",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T14:34:41.745506+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796092481.745522
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1507808291209994",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T14:34:41.764030+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796092481.7640448
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520416036609246",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T14:34:41.781477+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796092481.7814934
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1594953492656890",
+      "stage": "duplicate_photo",
+      "reason": "Source image was already published to this page",
+      "checked_at": "2026-11-30T14:35:26.940044+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796092526.9400604
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1623368456490945",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T14:37:17.903118+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796092637.9031386
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122131733763277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T14:37:25.741544+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796092645.7415612
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1623219249839199",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T14:37:35.111752+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796092655.1117687
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122195317322935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 32.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T14:37:42.919382+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796092662.9194014
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122195302544935135",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-11-30T14:37:50.825840+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796092670.825856
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122195302544935135",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-11-30T14:38:25.035037+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796092705.035052
     }
   ]
 }
