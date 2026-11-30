@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:12:38.390622+00:00",
+  "updated_at": "2026-11-30T10:35:20.003932+00:00",
   "rejections": [
     {
       "channel_id": "Daily Hollywood",
@@ -14448,24 +14448,6 @@
     },
     {
       "channel_id": "Music Store",
-      "post_id": "1506890627968427",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-11-29T22:34:57.900753+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796034897.9007735
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519512160032967",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-29T22:35:01.162048+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796034901.1620672
-    },
-    {
-      "channel_id": "Music Store",
       "post_id": "1519490763368440",
       "stage": "content_or_layout",
       "reason": "Source frame has no verified publisher anchor",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-11-30T10:12:38.390622+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796076758.3906395
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1506890627968427",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-30T10:35:16.664979+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796078116.6650012
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519512160032967",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T10:35:20.003932+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796078120.0039554
     }
   ]
 }
