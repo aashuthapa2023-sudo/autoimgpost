@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-11-30T02:34:37.366608+00:00",
+  "updated_at": "2026-11-30T03:07:19.049277+00:00",
   "rejections": [
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122127482445298539",
-      "stage": "content_or_layout",
-      "reason": "Source graphics leave too little usable photograph",
-      "checked_at": "2026-11-22T06:36:40.178475+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1795372600.1784947
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1619032563361014",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-22T07:04:45.346702+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795374285.3467202
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1619173073346963",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-22T07:34:40.582067+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795376080.5820892
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1668634045308586",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-22T08:07:25.222278+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795378045.2223058
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1183148114212442",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-22T08:07:34.584404+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795378054.584425
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1183097814217472",
@@ -14519,60 +14474,6 @@
       "retry_after": 1796002760.0242858
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1622636019877718",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 26.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T14:34:19.160194+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796006059.16021
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519471533370363",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:02.024696+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796006102.0247114
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519451660039017",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:02.038463+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796006102.038474
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519432043374312",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:02.054299+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796006102.0543094
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519317316719118",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:02.066796+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796006102.0668068
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1519299250054258",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:02.079029+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796006102.0790393
-    },
-    {
       "channel_id": "Music Store",
       "post_id": "1519262526724597",
       "stage": "topic_or_caption",
@@ -14673,105 +14574,6 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1519471533370363",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.672842+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.672853
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519451660039017",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.686392+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.6864026
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519432043374312",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.698746+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.6987565
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519394590044724",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.711309+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.711319
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519352030048980",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.723809+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.7238183
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519317316719118",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.736228+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.7362378
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519299250054258",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.748672+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.7486815
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519262526724597",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.761026+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.7610352
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519229593394557",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.773521+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.773531
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519211083396408",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.785965+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.785974
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519191593398357",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T14:35:45.798329+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796006145.798338
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1519412646709585",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
@@ -14805,15 +14607,6 @@
       "checked_at": "2026-11-29T14:36:11.319636+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796006171.3196511
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122128282755298539",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-29T14:37:10.067159+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796006230.0671768
     },
     {
       "channel_id": "US Army Fans AI",
@@ -18000,6 +17793,213 @@
       "checked_at": "2026-11-30T02:34:37.366608+00:00",
       "policy_signature": "76b1e04e7afade22",
       "retry_after": 1796049277.3666222
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1622636019877718",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 26.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T03:04:07.726973+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796051047.7269921
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519471533370363",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:04:46.361171+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051086.3611827
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519451660039017",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:04:46.386609+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051086.3866258
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519432043374312",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:04:46.400693+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051086.4007027
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519317316719118",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:04:46.414309+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051086.4143176
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519299250054258",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:04:46.427582+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051086.4275913
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520470259937157",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T03:04:51.349251+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051091.3492675
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520450853272431",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T03:04:55.927632+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051095.92765
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520433693274147",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T03:05:00.625367+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051100.625384
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1521033456563894",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T03:05:04.232500+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796051104.2325177
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519471533370363",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.545440+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.54545
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519451660039017",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.560488+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.5605016
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519432043374312",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.574447+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.574461
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519394590044724",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.588004+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.5880144
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519352030048980",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.601557+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.6015666
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519317316719118",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.614988+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.614997
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519299250054258",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.628202+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.6282113
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519262526724597",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.641709+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.641719
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519229593394557",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.664317+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.6643317
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519211083396408",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.677813+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.677825
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519191593398357",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T03:05:30.691378+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796051130.6913877
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1595036132648626",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T03:06:25.273165+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796051185.2731817
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122128282755298539",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T03:07:19.049277+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796051239.049293
     }
   ]
 }
