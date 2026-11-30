@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:37:57.508001+00:00",
+  "updated_at": "2026-11-30T13:11:15.485466+00:00",
   "rejections": [
     {
       "channel_id": "Daily Hollywood",
@@ -14420,15 +14420,6 @@
       "retry_after": 1796033158.0566401
     },
     {
-      "channel_id": "oceans_secret",
-      "post_id": "122124636549320544",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 32.2 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T22:06:43.831273+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796033203.8312924
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "1473266478280028",
       "stage": "topic_or_caption",
@@ -14519,105 +14510,6 @@
       "retry_after": 1796042265.6674159
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1629496812314589",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-30T01:04:01.389374+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796043841.389391
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1627843929146544",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-11-30T01:04:11.449102+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796043851.4491203
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520358753298031",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T01:04:49.365193+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043889.3652074
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1507683474555809",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-30T01:05:00.378423+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043900.3784413
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1507577107899779",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 8.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-30T01:05:10.136805+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043910.1368246
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520235853293931",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:05:13.257526+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043913.2575452
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1507533584570798",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.5 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-30T01:05:22.829985+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043922.8300037
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520168236634026",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-30T01:05:25.962344+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043925.9623666
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1507460024578154",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:05:35.508569+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043935.5085888
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520447686622471",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:05:40.579637+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043940.579654
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520117963322110",
-      "stage": "duplicate_photo",
-      "reason": "Source image was already published to this page",
-      "checked_at": "2026-11-30T01:05:40.726453+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796043940.72647
-    },
-    {
       "channel_id": "Music Store",
       "post_id": "1519864073347499",
       "stage": "duplicate_photo",
@@ -14625,69 +14517,6 @@
       "checked_at": "2026-11-30T01:05:40.843995+00:00",
       "policy_signature": "76b1e04e7afade22",
       "retry_after": 1796043940.8440108
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1507577107899779",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 8.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-30T01:06:08.529293+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043968.5293124
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1520235853293931",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:06:11.651231+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043971.6512501
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1507533584570798",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.5 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-30T01:06:21.406156+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043981.4061809
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1520168236634026",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-30T01:06:24.545904+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043984.545925
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1507460024578154",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:06:34.201983+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043994.2020032
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1623163296491657",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-11-30T01:06:39.312606+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796043999.3126264
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122131924191277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T01:09:03.931804+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796044143.9318254
     },
     {
       "channel_id": "daily_netflix",
@@ -18000,6 +17829,177 @@
       "checked_at": "2026-11-30T12:37:57.508001+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796085477.5080214
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629496812314589",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-11-30T13:04:48.937965+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796087088.93798
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627843929146544",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-11-30T13:05:04.217950+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796087104.2179668
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520358753298031",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T13:05:41.529197+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087141.5292063
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1507683474555809",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-11-30T13:05:57.605037+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087157.6050541
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1507577107899779",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 8.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T13:06:12.271940+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087172.2719615
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520235853293931",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:06:17.147543+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087177.1475596
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1507533584570798",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T13:06:31.775467+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087191.775486
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520168236634026",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T13:06:36.409226+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087196.4092457
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1507460024578154",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:06:50.937172+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087210.9371908
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520447686622471",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:06:58.574807+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087218.5748231
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1520117963322110",
+      "stage": "duplicate_photo",
+      "reason": "Source image was already published to this page",
+      "checked_at": "2026-11-30T13:06:58.812469+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796087218.812483
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1507577107899779",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 8.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T13:07:29.615812+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087249.6158316
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1520235853293931",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:07:34.376332+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087254.3763492
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1507533584570798",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T13:07:48.984140+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087268.98416
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1520168236634026",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-11-30T13:07:53.757766+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087273.7577846
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1507460024578154",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:08:08.205216+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087288.2052314
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1623163296491657",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-30T13:08:15.685714+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796087295.6857326
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122124636549320544",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 32.2 is below minimum threshold of 35.0",
+      "checked_at": "2026-11-30T13:09:38.605722+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796087378.6057403
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122131924191277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T13:11:15.485466+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796087475.4854822
     }
   ]
 }
