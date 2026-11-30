@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-11-30T10:35:20.003932+00:00",
+  "updated_at": "2026-11-30T11:06:26.088505+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1509856590998524",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-22T13:05:44.809609+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795395944.8096187
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1509840967666753",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-22T13:05:44.822055+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795395944.8220658
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1510000877650762",
@@ -14447,15 +14429,6 @@
       "retry_after": 1796033203.8312924
     },
     {
-      "channel_id": "Music Store",
-      "post_id": "1519490763368440",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-11-29T22:35:04.427384+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796034904.427402
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "1473266478280028",
       "stage": "topic_or_caption",
@@ -14463,15 +14436,6 @@
       "checked_at": "2026-11-29T22:38:05.927432+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796035085.9274461
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1627891409141796",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T23:04:22.777642+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796036662.7776542
     },
     {
       "channel_id": "daily_netflix",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-11-30T10:35:20.003932+00:00",
       "policy_signature": "76b1e04e7afade22",
       "retry_after": 1796078120.0039554
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627891409141796",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-11-30T11:04:36.499264+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796079876.4992747
+    },
+    {
+      "channel_id": "Music Store",
+      "post_id": "1519490763368440",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-11-30T11:05:24.060685+00:00",
+      "policy_signature": "76b1e04e7afade22",
+      "retry_after": 1796079924.0607173
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1680756034096387",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-11-30T11:06:19.132343+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796079979.1323605
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1680712217434102",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
+      "checked_at": "2026-11-30T11:06:26.088505+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796079986.0885236
     }
   ]
 }
