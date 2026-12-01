@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-01T12:10:35.227916+00:00",
+  "updated_at": "2026-12-01T12:35:22.196569+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1533444781988820",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T06:05:16.743613+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795457116.743623
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1583072953686375",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T06:05:16.757196+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795457116.7572064
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1511634440820739",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-01T12:10:35.227916+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796170235.227933
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1626028152871838",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-01T12:34:05.924924+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796171645.9249423
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122147341527240703",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-01T12:35:22.196569+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796171722.196587
     }
   ]
 }
