@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:38:34.260208+00:00",
+  "updated_at": "2026-12-01T11:04:04.172672+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1498232012167622",
-      "stage": "content_or_layout",
-      "reason": "Unrecognized source typography overlaps the subject",
-      "checked_at": "2026-11-23T05:36:08.569312+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795455368.5693302
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1510655284251988",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T05:36:25.293047+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795455385.2930694
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1510532060930977",
@@ -15842,42 +15824,6 @@
       "retry_after": 1796119605.6224098
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1623021069839213",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T22:34:47.317013+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796121287.3170283
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1521375863179930",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T22:35:16.468589+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796121316.4686074
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1506890627968427",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T22:35:16.489071+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796121316.4890893
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1623021069839213",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T22:35:16.507737+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796121316.5077555
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "122195770490935135",
       "stage": "photo_extraction",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-01T10:38:34.260208+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796164714.2602286
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1623021069839213",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-01T11:03:35.316689+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796166215.3166962
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1625968522877801",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-01T11:03:42.994437+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796166222.994452
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1625961312878522",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-01T11:03:47.271936+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796166227.271952
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1521375863179930",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-01T11:04:04.151665+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796166244.1516728
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1506890627968427",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-01T11:04:04.162573+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796166244.1625795
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1623021069839213",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-01T11:04:04.172672+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796166244.1726787
     }
   ]
 }
