@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-02T20:12:07.948013+00:00",
+  "updated_at": "2026-12-02T20:41:53.541115+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512719327378917",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T19:36:17.188670+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795505777.188681
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512693900714793",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T19:36:17.201411+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795505777.2014205
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512669067383943",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T19:36:17.214052+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795505777.2140625
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512644030719780",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T19:36:17.226647+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795505777.2266562
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1512617247389125",
@@ -15725,24 +15689,6 @@
       "retry_after": 1796241908.3718712
     },
     {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1477341077872568",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-02T08:07:47.866200+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796242067.8662202
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1477269747879701",
-      "stage": "source_quality",
-      "reason": "Low resolution: 300x300px (90,000 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-02T08:07:48.000958+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796242068.0009758
-    },
-    {
       "channel_id": "daily_netflix",
       "post_id": "1172144145172046",
       "stage": "topic_or_caption",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-02T20:12:07.948013+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796285527.948034
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122132206335277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-02T20:40:44.883706+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796287244.883722
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132206335277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-02T20:41:10.797911+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796287270.797921
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196081986935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-02T20:41:18.766464+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796287278.766481
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132206335277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-02T20:41:50.411626+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796287310.4116333
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1477341077872568",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T20:41:53.188252+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796287313.188268
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1477269747879701",
+      "stage": "source_quality",
+      "reason": "Low resolution: 300x300px (90,000 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-02T20:41:53.541115+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796287313.5411325
     }
   ]
 }
