@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:06:36.429711+00:00",
+  "updated_at": "2026-12-02T07:34:17.966312+00:00",
   "rejections": [
     {
       "channel_id": "Music Store",
@@ -16148,15 +16148,6 @@
       "retry_after": 1796191790.306776
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1629496148981322",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.1 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T19:04:50.769075+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796195090.7690923
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122195520326935135",
       "stage": "topic_or_caption",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-02T07:06:36.429711+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796238396.4297273
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629496148981322",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.1 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T07:34:17.966312+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796240057.9663363
     }
   ]
 }
