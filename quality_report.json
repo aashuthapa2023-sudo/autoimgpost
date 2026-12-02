@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:37:20.113062+00:00",
+  "updated_at": "2026-12-02T01:12:29.227655+00:00",
   "rejections": [
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122194223216935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T12:46:15.326422+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795481175.3264344
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "1673742927472951",
@@ -15914,15 +15905,6 @@
       "retry_after": 1796170235.227933
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1626028152871838",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T12:34:05.924924+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796171645.9249423
-    },
-    {
       "channel_id": "oceans_secret",
       "post_id": "122147341527240703",
       "stage": "source_quality",
@@ -15930,42 +15912,6 @@
       "checked_at": "2026-12-01T12:35:22.196569+00:00",
       "policy_signature": "c295b18b43236d9c",
       "retry_after": 1796171722.196587
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1627846412479629",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T13:04:40.387833+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796173480.3878498
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1521983356452514",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-01T13:05:09.041885+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796173509.0418947
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1509313424392814",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T13:05:26.665685+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796173526.6657028
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1626028152871838",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T13:05:27.308205+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796173527.3082237
     },
     {
       "channel_id": "US Army Fans AI",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-02T00:37:20.113062+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796215040.11307
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1626028152871838",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T01:11:09.304207+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796217069.3042235
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1627846412479629",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T01:11:23.124294+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796217083.124316
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1521983356452514",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-02T01:11:41.934872+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796217101.934885
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1509313424392814",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T01:11:51.553919+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796217111.553938
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1626028152871838",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T01:11:51.857415+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796217111.8574355
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1682680783903912",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-02T01:12:29.227655+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796217149.2276714
     }
   ]
 }
