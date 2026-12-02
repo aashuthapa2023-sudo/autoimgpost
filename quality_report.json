@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-02T11:34:14.191401+00:00",
+  "updated_at": "2026-12-02T12:07:30.579975+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512758540724719",
-      "stage": "duplicate_photo",
-      "reason": "Source image was already published to this page",
-      "checked_at": "2026-11-23T13:35:56.575465+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795484156.5754817
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1511954344122082",
@@ -15428,15 +15419,6 @@
       "retry_after": 1796168400.122491
     },
     {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195770490935135",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T11:40:37.310728+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796168437.3107438
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122132027649277454",
       "stage": "photo_extraction",
@@ -15734,42 +15716,6 @@
       "retry_after": 1796191715.2996395
     },
     {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122132047353277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-01T18:09:17.526252+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796191757.5262692
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195809274935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-01T18:09:36.072100+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796191776.0721176
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122132030709277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T18:09:43.111114+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796191783.111131
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122132027649277454",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T18:09:50.306758+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796191790.306776
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122195520326935135",
       "stage": "topic_or_caption",
@@ -15942,15 +15888,6 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122132107311277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T21:11:34.527240+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796202694.5272624
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "122131924191277454",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
@@ -16002,33 +15939,6 @@
       "checked_at": "2026-12-01T23:04:52.466768+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796209492.466794
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1625968522877801",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T23:34:10.475649+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796211250.475665
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1625961312878522",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T23:34:15.352833+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796211255.3528469
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1629498398981097",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T23:34:25.112234+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796211265.1122496
     },
     {
       "channel_id": "Daily Hollywood",
@@ -18000,6 +17910,96 @@
       "checked_at": "2026-12-02T11:34:14.191401+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796254454.191411
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1625968522877801",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T12:04:18.886941+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796256258.8869586
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1625961312878522",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T12:04:24.061429+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796256264.0614448
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629498398981097",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T12:04:34.164149+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796256274.1641674
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1627098342764819",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T12:04:57.350015+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796256297.3500319
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132107311277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T12:07:06.800716+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256426.800736
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132047353277454",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-02T12:07:12.449424+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256432.4494414
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122195809274935135",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-02T12:07:18.095272+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256438.0952957
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132030709277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T12:07:22.181489+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256442.1815062
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132027649277454",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T12:07:26.303410+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256446.3034265
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122195770490935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 15.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T12:07:30.579975+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796256450.5799916
     }
   ]
 }
