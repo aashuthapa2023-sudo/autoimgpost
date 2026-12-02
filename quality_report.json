@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-02T15:07:52.358372+00:00",
+  "updated_at": "2026-12-02T15:36:26.987124+00:00",
   "rejections": [
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1613774567430530",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 26.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-23T15:41:43.701934+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795491703.7019496
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1512512150732968",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T15:42:38.094716+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795491758.0947342
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1510995524217964",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-23T15:42:55.876926+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795491775.87694
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1510974947553355",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-02T15:07:52.358372+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796267272.358388
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1683406197164704",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-02T15:35:56.400147+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796268956.4001641
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1218443710508638",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T15:36:17.116667+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796268977.116689
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1683366503835340",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T15:36:26.987124+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796268986.9871407
     }
   ]
 }
