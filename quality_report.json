@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-02T13:37:15.223446+00:00",
+  "updated_at": "2026-12-02T14:05:23.437872+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1499199665404190",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-23T13:36:45.765011+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795484205.7650316
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1583072637019740",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-23T13:36:48.973398+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795484208.9734175
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1511607714156745",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-02T13:37:15.223446+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796261835.2234643
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1218337690519240",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T14:05:15.302162+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796263515.3021832
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1197154762811777",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-02T14:05:23.437872+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796263523.4378922
     }
   ]
 }
