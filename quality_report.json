@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-02T02:13:28.433029+00:00",
+  "updated_at": "2026-12-02T02:38:28.733013+00:00",
   "rejections": [
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1673742927472951",
-      "stage": "source_quality",
-      "reason": "Low resolution: 640x453px (289,920 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-23T12:46:20.744561+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795481180.7445767
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1615457620615362",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T12:46:25.707251+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795481185.70727
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1615222303972227",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-23T12:46:30.789539+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795481190.789558
-    },
     {
       "channel_id": "Life in Army Boots",
       "post_id": "122194223216935135",
@@ -15878,15 +15851,6 @@
       "retry_after": 1796170235.227933
     },
     {
-      "channel_id": "oceans_secret",
-      "post_id": "122147341527240703",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T12:35:22.196569+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796171722.196587
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122132047353277454",
       "stage": "content_or_layout",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-12-02T02:13:28.433029+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796220808.433045
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1597328979086008",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-02T02:35:29.513803+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796222129.513821
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122147341527240703",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-02T02:36:23.617937+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796222183.617956
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122195970644935135",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-02T02:38:28.234523+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796222308.2345417
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1478403027766373",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-02T02:38:28.733013+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796222308.7330308
     }
   ]
 }
