@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-03T19:46:23.523181+00:00",
+  "updated_at": "2026-12-03T20:08:45.103497+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1511835674133949",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-24T08:46:33.536999+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795553193.5370092
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122194340966935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-24T09:38:35.140959+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795556315.1409807
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122194313144935135",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 32.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-24T09:38:39.897629+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795556319.897648
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1499332018724288",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-03T19:46:23.523181+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796370383.5231886
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122196255104935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T20:07:29.897960+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796371649.8979752
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196255104935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T20:08:04.446672+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796371684.4466848
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196255104935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T20:08:45.103497+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796371725.1035087
     }
   ]
 }
