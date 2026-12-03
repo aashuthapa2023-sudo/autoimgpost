@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:11:13.571005+00:00",
+  "updated_at": "2026-12-03T21:35:43.709986+00:00",
   "rejections": [
     {
       "channel_id": "US Army Fans AI",
@@ -15293,33 +15293,6 @@
       "retry_after": 1796321298.903737
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1631964095401194",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 4.1 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T07:05:45.717289+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796324745.7173097
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1626159016192085",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 21.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T07:05:53.954353+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796324753.9543726
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1631795658751371",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-03T07:06:10.091834+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796324770.0918503
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1510696164254540",
       "stage": "photo_extraction",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-03T21:11:13.571005+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796375473.5710216
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1631964095401194",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 4.1 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-03T21:35:28.640618+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796376928.6406376
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1626159016192085",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 21.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-03T21:35:33.724936+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796376933.7249525
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1631795658751371",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-03T21:35:43.709986+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796376943.7100039
     }
   ]
 }
