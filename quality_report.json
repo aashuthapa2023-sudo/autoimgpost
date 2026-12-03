@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:11:32.486759+00:00",
+  "updated_at": "2026-12-03T13:36:41.340146+00:00",
   "rejections": [
     {
       "channel_id": "Music Store",
@@ -15509,15 +15509,6 @@
       "retry_after": 1796303146.4450164
     },
     {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122132027649277454",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T01:07:43.469248+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796303263.4692638
-    },
-    {
       "channel_id": "Life in Army Boots",
       "post_id": "122131948455277454",
       "stage": "content_or_layout",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-03T13:11:32.486759+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796346692.4867709
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122132027649277454",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-03T13:36:41.340146+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796348201.3401656
     }
   ]
 }
