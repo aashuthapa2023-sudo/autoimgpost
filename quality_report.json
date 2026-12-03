@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-03T03:38:35.406934+00:00",
+  "updated_at": "2026-12-03T04:42:11.047906+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1500365591954264",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 25.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-24T02:12:45.181204+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795529565.181221
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1512862970697886",
@@ -15654,48 +15645,12 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1523106249673558",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-02T16:05:14.953692+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796270714.9537122
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1508306154493541",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
       "checked_at": "2026-12-02T16:34:25.658468+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796272465.6584804
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122132039451277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-02T16:35:55.387483+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796272555.3874962
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122132039451277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-02T16:36:20.496359+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796272580.4963708
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132039451277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-02T16:36:50.845491+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796272610.8455017
     },
     {
       "channel_id": "Daily Hollywood",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-12-03T03:38:35.406934+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796312315.4069502
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1523106249673558",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T04:38:55.050654+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796315935.050663
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1510798797577610",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-03T04:39:03.944190+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796315943.9442065
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122132039451277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T04:41:15.917946+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796316075.9179566
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132039451277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T04:41:41.311701+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796316101.3117092
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132039451277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-03T04:42:11.047906+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796316131.0479143
     }
   ]
 }
