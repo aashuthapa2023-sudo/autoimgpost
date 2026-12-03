@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-03T22:06:07.652753+00:00",
+  "updated_at": "2026-12-03T22:39:25.755432+00:00",
   "rejections": [
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122131139793277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-24T13:08:44.583668+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795568924.5836873
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "122194366274935135",
@@ -15402,51 +15393,6 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "122196081986935135",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-03T08:37:59.562045+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796330279.5620632
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132099391277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-03T08:38:04.010485+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796330284.010504
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132091297277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-03T08:38:08.406045+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796330288.4060662
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1478057184467624",
-      "stage": "source_quality",
-      "reason": "Low resolution: 300x300px (90,000 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-03T08:38:08.715063+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796330288.7150807
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1477901137816562",
-      "stage": "source_quality",
-      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-03T08:38:09.067840+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796330289.0678577
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "1477837054489637",
       "stage": "source_quality",
       "reason": "Low resolution: 578x578px (334,084 pixels; minimum required is 500px short-edge & 350,000px area)",
@@ -15768,15 +15714,6 @@
       "checked_at": "2026-12-03T10:07:59.410987+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796335679.4109983
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132107311277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-03T10:08:03.561503+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796335683.5615208
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -18000,6 +17937,69 @@
       "checked_at": "2026-12-03T22:06:07.652753+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796378767.6527634
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1522414179742765",
+      "stage": "duplicate_photo",
+      "reason": "Retained photograph was already published to this page",
+      "checked_at": "2026-12-03T22:35:00.179681+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796380500.1796975
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196081986935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-03T22:39:01.382215+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380741.382231
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132107311277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-03T22:39:09.266689+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380749.2667055
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132099391277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-03T22:39:16.978028+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380756.9780433
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132091297277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-03T22:39:24.585634+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380764.5856502
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1478057184467624",
+      "stage": "source_quality",
+      "reason": "Low resolution: 300x300px (90,000 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-03T22:39:25.207573+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380765.2075891
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1477901137816562",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-03T22:39:25.755432+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796380765.7554471
     }
   ]
 }
