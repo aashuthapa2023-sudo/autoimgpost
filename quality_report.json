@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-04T03:37:33.103991+00:00",
+  "updated_at": "2026-12-04T04:07:48.190099+00:00",
   "rejections": [
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122194385540935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-24T16:08:07.840345+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795579687.8403563
-    },
     {
       "channel_id": "Life in Army Boots",
       "post_id": "122194385540935135",
@@ -16148,15 +16139,6 @@
       "retry_after": 1796351890.8064325
     },
     {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122196141428935135",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-03T14:38:39.643002+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796351919.6430244
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1521512589832924",
       "stage": "topic_or_caption",
@@ -16257,48 +16239,12 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "122195970644935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-03T15:08:29.072827+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796353709.0728455
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1478403027766373",
-      "stage": "source_quality",
-      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-03T15:08:29.351080+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796353709.3510983
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132047353277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-03T15:08:35.257196+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796353715.2572134
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "122132030709277454",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
       "checked_at": "2026-12-03T15:08:39.745694+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796353719.7457116
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1625961312878522",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T15:35:40.404861+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796355340.4048798
     },
     {
       "channel_id": "nepal_speaks",
@@ -16308,42 +16254,6 @@
       "checked_at": "2026-12-03T15:36:33.391014+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1796355393.3910315
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122147341527240703",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T15:37:19.363694+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796355439.3637178
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122196145826935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-03T15:37:56.553390+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796355476.5534024
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122196145826935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-03T15:38:31.160772+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796355511.160783
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122196145826935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-03T15:39:11.004617+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796355551.0046296
     },
     {
       "channel_id": "Daily Hollywood",
@@ -18000,6 +17910,96 @@
       "checked_at": "2026-12-04T03:37:33.103991+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796398653.1040063
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1625961312878522",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-04T04:04:21.171327+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796400261.1713443
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122147341527240703",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-04T04:05:53.648542+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796400353.6485615
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122196145826935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T04:06:30.579893+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796400390.5799053
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196145826935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T04:06:55.106705+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796400415.1067173
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196145826935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T04:07:24.952645+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400444.9526572
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196294710935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-04T04:07:31.219367+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400451.2193818
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196141428935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-04T04:07:36.796501+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400456.7965188
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122195970644935135",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-04T04:07:42.208240+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400462.2082589
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1478403027766373",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-04T04:07:42.466808+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400462.4668279
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122132047353277454",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-04T04:07:48.190099+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796400468.1901176
     }
   ]
 }
