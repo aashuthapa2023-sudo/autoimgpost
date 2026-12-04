@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:40:07.276506+00:00",
+  "updated_at": "2026-12-04T10:04:42.114682+00:00",
   "rejections": [
     {
       "channel_id": "Music Store",
@@ -15708,24 +15708,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1626159016192085",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 21.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T21:35:33.724936+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796376933.7249525
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1631795658751371",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-03T21:35:43.709986+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796376943.7100039
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1633193438611593",
       "stage": "content_or_layout",
       "reason": "Source frame has no verified publisher anchor",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-04T09:40:07.276506+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796420407.2765243
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1626159016192085",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 21.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-04T10:04:30.935780+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796421870.9358091
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1631795658751371",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-04T10:04:42.114682+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796421882.1147034
     }
   ]
 }
