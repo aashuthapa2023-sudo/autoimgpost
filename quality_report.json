@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-04T18:09:13.532803+00:00",
+  "updated_at": "2026-12-04T18:39:44.218513+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1672079344964056",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-25T02:38:40.353244+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795617520.3532593
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1588259236659649",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-25T02:38:58.605041+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795617538.6050541
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1588238889995017",
@@ -15572,24 +15554,6 @@
       "retry_after": 1796409298.6714535
     },
     {
-      "channel_id": "oceans_secret",
-      "post_id": "122128624263298539",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 34.4 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-04T06:36:26.289749+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796409386.289765
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122196000764935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-04T06:37:03.079435+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1796409423.0794463
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122132093085277454",
       "stage": "topic_or_caption",
@@ -15609,30 +15573,12 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122196000764935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-04T06:37:27.019260+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796409447.0192711
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "122195893886935135",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
       "checked_at": "2026-12-04T06:37:27.033059+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796409447.0330698
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122196000764935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-04T06:37:56.492657+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796409476.4926682
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-04T18:09:13.532803+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796450953.5328403
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629861335821853",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-04T18:35:58.002405+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796452558.0024202
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512573954066761",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T18:36:41.924700+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796452601.9247131
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122128624263298539",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 34.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-04T18:37:55.566775+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796452675.5667956
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122196000764935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T18:38:40.148290+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796452720.1483033
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196000764935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T18:39:09.109461+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796452749.109477
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196000764935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-04T18:39:44.218513+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796452784.2185225
     }
   ]
 }
