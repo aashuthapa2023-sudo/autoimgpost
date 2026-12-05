@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:08:29.254502+00:00",
+  "updated_at": "2026-12-05T23:34:20.880271+00:00",
   "rejections": [
     {
       "channel_id": "nepal_speaks",
@@ -15608,24 +15608,6 @@
       "retry_after": 1796510356.027372
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1634174195180184",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-05T11:04:28.761258+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796511868.7612782
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1628591675948819",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-05T11:04:33.837474+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796511873.837492
-    },
-    {
       "channel_id": "nepal_speaks",
       "post_id": "1200128612514392",
       "stage": "content_or_layout",
@@ -17742,15 +17724,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1629957672478886",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-05T22:28:42.121857+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796512422.1218736
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1630024052472248",
       "stage": "content_or_layout",
       "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-05T23:08:29.254502+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796555309.2545266
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629957672478886",
+      "stage": "source_image",
+      "reason": "Image is unavailable or corrupt",
+      "checked_at": "2026-12-05T23:34:02.563816+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796516342.5638282
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1634174195180184",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-05T23:34:15.952662+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796556855.9526782
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1628591675948819",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-05T23:34:20.880271+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796556860.8802865
     }
   ]
 }
