@@ -1,96 +1,6 @@
 {
-  "updated_at": "2026-12-05T04:04:44.982497+00:00",
+  "updated_at": "2026-12-05T04:37:00.530500+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1620509530105937",
-      "stage": "source_quality",
-      "reason": "Low resolution: 193x216px (41,688 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-25T08:39:14.970320+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795639154.9703393
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1622438353020435",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 16.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-25T09:04:21.196441+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795640661.1964624
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1586066510053686",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.098011+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.0980184
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1586025356724468",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.108348+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.108356
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1536061068393858",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.117879+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.117886
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1586004023393268",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.127316+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.1273224
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1536042118395753",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.136825+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.136831
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1585982776728726",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.146206+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.1462119
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1536022028397762",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.155609+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.1556156
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1585970636729940",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T09:05:12.165040+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795640712.1650484
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1536011918398773",
@@ -17894,15 +17804,6 @@
       "retry_after": 1796483365.368456
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1629957672478886",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-05T03:34:33.499780+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796444373.4997945
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1523583759625807",
       "stage": "topic_or_caption",
@@ -18000,6 +17901,105 @@
       "checked_at": "2026-12-05T04:04:44.982497+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796486684.9825106
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629957672478886",
+      "stage": "source_image",
+      "reason": "Image is unavailable or corrupt",
+      "checked_at": "2026-12-05T04:34:59.803912+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796447999.803931
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1525376442779872",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 13.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-05T04:35:19.837803+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796488519.8378186
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512677647389725",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 31.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-05T04:35:26.098482+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796488526.0984983
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512649044059252",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-05T04:35:28.990416+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796488528.9904332
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512604160730407",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-05T04:35:33.153919+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796488533.1539397
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1686235256881798",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-05T04:36:24.097676+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488584.0976949
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1686193856885938",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-05T04:36:29.767635+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488589.7676578
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1686163513555639",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-05T04:36:38.324460+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488598.3244784
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1686116586893665",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-05T04:36:46.000876+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488606.0008981
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1685701146935209",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-05T04:36:54.539962+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488614.5399835
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1685649916940332",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 4.2 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-05T04:37:00.530500+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796488620.5305195
     }
   ]
 }
