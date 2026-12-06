@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:07:53.151294+00:00",
+  "updated_at": "2026-12-06T16:38:21.731167+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "1676154110565166",
-      "stage": "source_quality",
-      "reason": "Low resolution: 640x468px (299,520 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-26T01:38:32.742487+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795700312.742506
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122194535930935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-26T01:38:36.984005+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795700316.9840267
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122131254501277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-26T01:38:41.030511+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795700321.0305336
-    },
     {
       "channel_id": "Life in Army Boots",
       "post_id": "122194520228935135",
@@ -15780,33 +15753,6 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1512522814071875",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-06T04:34:48.233974+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796574888.233984
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1525187389465444",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-06T04:34:48.253071+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796574888.2530813
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1512482497409240",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-06T04:34:48.271689+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796574888.2717018
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1513076167349873",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
@@ -17706,15 +17652,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1629957672478886",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-06T15:34:54.169584+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796573994.1696029
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1629463312528322",
       "stage": "photo_extraction",
       "reason": "Blurry image detected: Sharpness variance 16.6 is below minimum threshold of 35.0",
@@ -18000,6 +17937,69 @@
       "checked_at": "2026-12-06T16:07:53.151294+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796616473.1513104
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629957672478886",
+      "stage": "source_image",
+      "reason": "Image is unavailable or corrupt",
+      "checked_at": "2026-12-06T16:35:00.045180+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796577600.045197
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512522814071875",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:35:22.794419+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796618122.794428
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1525187389465444",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:35:22.810777+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796618122.8107858
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1512482497409240",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:35:22.826636+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796618122.826644
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122196661562935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:37:14.600795+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796618234.6008046
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196661562935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:37:44.456379+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796618264.4563892
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196661562935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-06T16:38:21.731167+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796618301.7311764
     }
   ]
 }
