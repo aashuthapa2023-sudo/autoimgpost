@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-06T22:05:14.343370+00:00",
+  "updated_at": "2026-12-06T22:38:06.982640+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122131296603277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-26T06:39:17.163291+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795718357.1633017
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1623351809595756",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-26T07:05:12.478215+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795719912.4782298
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1616873397120647",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 23.5 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-26T07:05:20.188242+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795719920.1882591
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1516219300362253",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-26T07:06:13.492378+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795719973.4923947
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1516199800364203",
@@ -17868,15 +17832,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1629957672478886",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-06T21:34:07.128398+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796595547.1284144
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1635321821732088",
       "stage": "content_or_layout",
       "reason": "Source frame has no verified publisher anchor",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-12-06T22:05:14.343370+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1796637914.343385
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1637657784831825",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-06T22:34:48.603619+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796639688.6036344
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629957672478886",
+      "stage": "source_image",
+      "reason": "Image is unavailable or corrupt",
+      "checked_at": "2026-12-06T22:34:48.694904+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796599188.6949227
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1514899650500858",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 20.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-06T22:35:23.403468+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796639723.403488
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1527498975900952",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 33.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-06T22:35:23.612229+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796639723.6122487
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1483706620569347",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-06T22:38:06.982640+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796639886.9826615
     }
   ]
 }
