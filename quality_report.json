@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-06T00:09:01.242212+00:00",
+  "updated_at": "2026-12-06T00:37:26.199340+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1209373938082282",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-25T15:37:15.096077+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795664235.0960956
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1616158987192088",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-25T16:34:46.993900+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1795667686.9939294
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122194525238935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T16:37:55.440580+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795667875.4405959
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122194525238935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T16:38:30.020210+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795667910.020221
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122194525238935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-25T16:39:10.052251+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795667950.0522654
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1514745180509665",
@@ -17823,15 +17778,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1629957672478886",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-05T23:34:02.563816+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796516342.5638282
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1634174195180184",
       "stage": "content_or_layout",
       "reason": "Removed source headline contains uncertain OCR words",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-06T00:09:01.242212+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796558941.2422328
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1629957672478886",
+      "stage": "source_image",
+      "reason": "Image is unavailable or corrupt",
+      "checked_at": "2026-12-06T00:34:41.594895+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796519981.594915
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1513847703939386",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 13.3 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-06T00:35:12.560273+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796560512.5602927
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1513833467274143",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-06T00:35:16.810589+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796560516.8106103
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1526475816003268",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-06T00:35:21.499564+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796560521.4995835
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1602026275282945",
+      "stage": "source_language",
+      "reason": "Source caption does not match the page language",
+      "checked_at": "2026-12-06T00:35:58.152180+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796560558.152202
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1632044162290041",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-06T00:37:26.199340+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1796560646.1993618
     }
   ]
 }
