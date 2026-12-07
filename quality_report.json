@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-07T18:41:04.008991+00:00",
+  "updated_at": "2026-12-07T19:08:44.101359+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1469571151982894",
-      "stage": "source_quality",
-      "reason": "Low resolution: 189x216px (40,824 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-11-26T12:09:36.251498+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795738176.251518
-    },
     {
       "channel_id": "Guardians of Liberty",
       "post_id": "122194600376935135",
@@ -15600,24 +15591,6 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "1482398330700176",
-      "stage": "source_quality",
-      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-07T04:08:30.100373+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796659710.10039
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1482114757395200",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-12-07T04:37:23.666651+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796661443.666668
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "122196517718935135",
       "stage": "content_or_layout",
       "reason": "Removed source headline contains uncertain OCR words",
@@ -15735,39 +15708,12 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122132420049277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-07T05:09:10.396879+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796663350.3968968
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "1687726619407915",
       "stage": "source_quality",
       "reason": "Blurry image detected: Sharpness variance 14.5 is below minimum threshold of 35.0",
       "checked_at": "2026-12-07T05:09:11.207903+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796663351.207922
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122196734972935135",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 2.4 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-07T05:09:54.731833+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796663394.7318509
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1483461327260543",
-      "stage": "source_quality",
-      "reason": "Low resolution: 300x450px (135,000 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-07T05:09:55.246474+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796663395.2464907
     },
     {
       "channel_id": "US Army Fans AI",
@@ -15912,15 +15858,6 @@
       "checked_at": "2026-12-07T06:39:05.882530+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796668745.8825421
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1483246617282014",
-      "stage": "source_quality",
-      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-07T06:39:06.180932+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796668746.1809533
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -18000,6 +17937,69 @@
       "checked_at": "2026-12-07T18:41:04.008991+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1796712064.00901
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122132420049277454",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-07T19:07:32.819251+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796713652.819268
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196838304935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-07T19:08:19.952366+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713699.9523869
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196734972935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 2.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-07T19:08:27.332982+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713707.333002
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1483461327260543",
+      "stage": "source_quality",
+      "reason": "Low resolution: 300x450px (135,000 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-07T19:08:27.848143+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713707.8481612
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1483246617282014",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-07T19:08:28.342292+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713708.3423085
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1482398330700176",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-07T19:08:28.840995+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713708.841013
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1482114757395200",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-07T19:08:44.101359+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796713724.101377
     }
   ]
 }
