@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:09:22.458901+00:00",
+  "updated_at": "2026-12-07T22:36:20.820740+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122194600376935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-26T13:39:34.145375+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795743574.1453893
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1537494438250521",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-26T14:05:20.233223+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795745120.2332315
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1515671823750334",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-26T14:05:20.246805+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795745120.2468145
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1515622753755241",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-07T22:09:22.458901+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796724562.4589188
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1528822655768584",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-07T22:35:26.752468+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796726126.7524886
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1604387935046779",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-07T22:36:20.807278+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796726180.8072972
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1604277705057802",
+      "stage": "source_language",
+      "reason": "Source caption does not match the page language",
+      "checked_at": "2026-12-07T22:36:20.820740+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796726180.8207552
     }
   ]
 }
