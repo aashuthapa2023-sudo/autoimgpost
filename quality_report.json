@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-08T11:08:12.390071+00:00",
+  "updated_at": "2026-12-08T11:25:03.934789+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1189321846928402",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-26T16:37:48.292224+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795754268.292239
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1149129637662566",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-08T11:08:12.390071+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796771292.3900893
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1634190115388975",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 13.1 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-08T11:25:03.934789+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796772303.9348087
     }
   ]
 }
