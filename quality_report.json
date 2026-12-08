@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:09:09.294816+00:00",
+  "updated_at": "2026-12-08T22:35:08.772837+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1514426723874844",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-27T07:06:02.068202+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795806362.068215
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1503529644971192",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-08T22:09:09.294816+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796810949.294832
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1690298926475431",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 12.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-08T22:35:08.772837+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796812508.772856
     }
   ]
 }
