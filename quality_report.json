@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-08T22:45:27.350902+00:00",
+  "updated_at": "2026-12-08T23:08:47.475417+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1686685006831970",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-27T07:35:11.350120+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795808111.350133
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1515229753794541",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 25.8 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-27T07:35:44.779847+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795808144.7798648
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1502339815090175",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 6.5 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-27T07:36:02.136514+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795808162.136532
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1515158413801675",
@@ -15734,24 +15707,6 @@
       "retry_after": 1796771155.2470477
     },
     {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122196872738935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-08T11:07:37.545398+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796771257.5454152
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122196872738935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-08T11:08:12.390071+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796771292.3900893
-    },
-    {
       "channel_id": "daily_netflix",
       "post_id": "1634190115388975",
       "stage": "photo_extraction",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-12-08T22:45:27.350902+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796813127.3509214
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1529973482320168",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-08T23:05:37.119928+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796814337.1199384
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1529947918989391",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-08T23:05:37.137142+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796814337.1371522
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1529931645657685",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-08T23:05:37.153518+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796814337.1535263
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196872738935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-08T23:07:58.032218+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1796814478.0322363
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122196872738935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-08T23:08:47.475417+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796814527.4754343
     }
   ]
 }
