@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-08T06:08:09.379088+00:00",
+  "updated_at": "2026-12-08T06:36:20.236208+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1587681613225509",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-26T16:06:04.442719+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795752364.4427288
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1587661419894195",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-26T16:06:04.454821+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795752364.4548314
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1537522234914408",
@@ -15779,33 +15761,6 @@
       "retry_after": 1796662561.3557425
     },
     {
-      "channel_id": "nepal_speaks",
-      "post_id": "1202518662275387",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-07T17:09:25.940832+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796706565.9408514
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1202475582279695",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-07T17:09:33.523771+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796706573.5237906
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1202473292279924",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-07T17:09:40.418927+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796706580.4189482
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122196435524935135",
       "stage": "topic_or_caption",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-12-08T06:08:09.379088+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796753289.3791072
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1516076980383125",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 6.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-08T06:35:15.198412+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796754915.1984346
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1528601992457317",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-08T06:35:19.864055+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796754919.8640742
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1202518662275387",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-08T06:36:05.389911+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796754965.3899314
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1202475582279695",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-08T06:36:13.089235+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796754973.0892546
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1202473292279924",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-08T06:36:20.236208+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796754980.236228
     }
   ]
 }
