@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-10T12:36:19.199231+00:00",
+  "updated_at": "2026-12-10T13:06:49.469114+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1515622753755241",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T03:06:30.622368+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795878390.6223829
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1515515967099253",
@@ -15060,15 +15051,6 @@
     },
     {
       "channel_id": "daily_netflix",
-      "post_id": "1179744071078720",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-10T01:04:53.275387+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796907893.2753983
-    },
-    {
-      "channel_id": "daily_netflix",
       "post_id": "1634833625324624",
       "stage": "content_or_layout",
       "reason": "Source frame would crop a face; choose another image",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-10T12:36:19.199231+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796949379.1992462
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1179744071078720",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-10T13:04:56.933807+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796951096.9338183
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122129332125298539",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-10T13:06:49.469114+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1796951209.4691305
     }
   ]
 }
