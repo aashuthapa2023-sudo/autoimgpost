@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-10T22:41:51.648245+00:00",
+  "updated_at": "2026-12-10T23:08:55.841943+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122194956068935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T09:08:41.885343+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795900121.8853536
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1517005946950255",
@@ -14735,15 +14726,6 @@
       "retry_after": 1796938714.0086732
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1639901091274161",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-12-10T10:35:26.722064+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796942126.7220812
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1636563398484980",
       "stage": "photo_extraction",
@@ -14796,60 +14778,6 @@
       "checked_at": "2026-12-10T10:36:34.396851+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1796942194.3968656
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1689988439839813",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-10T10:37:11.477579+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942231.4775968
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1689963856508938",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-10T10:37:24.684079+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942244.684095
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1604664841685755",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-10T10:37:39.597349+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942259.5973659
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1689876056517718",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-10T10:37:50.029349+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942270.0293667
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1689847279853929",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-10T10:37:59.219199+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942279.2192168
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1689818136523510",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-10T10:38:12.111741+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796942292.1117578
     },
     {
       "channel_id": "Life in Army Boots",
@@ -18000,6 +17928,78 @@
       "checked_at": "2026-12-10T22:41:51.648245+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1796985711.6482635
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1639901091274161",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-10T23:05:12.082977+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1796987112.0830112
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1689988439839813",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-10T23:06:08.257879+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987168.257899
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1689963856508938",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-10T23:06:17.145336+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987177.1453571
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1604664841685755",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-10T23:06:27.428270+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987187.4282935
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1689876056517718",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-10T23:06:34.581837+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987194.5818563
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1689847279853929",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-10T23:06:41.109991+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987201.1100097
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1689818136523510",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-10T23:06:50.116514+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1796987210.1165335
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197362500935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-10T23:08:55.841943+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1796987335.8419611
     }
   ]
 }
