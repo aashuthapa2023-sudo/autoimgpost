@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:38:06.517795+00:00",
+  "updated_at": "2026-12-11T09:05:21.881046+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1590552019605135",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-28T17:05:42.896838+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795928742.8968549
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1590542152939455",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-11T08:38:06.517795+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797021486.5178132
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519806950010128",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-11T09:05:21.881046+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797023121.8810651
     }
   ]
 }
