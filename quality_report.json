@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-11T21:37:25.788365+00:00",
+  "updated_at": "2026-12-11T22:05:04.864774+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1192640493263204",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T19:07:05.839523+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795936025.8395514
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1192629289930991",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T19:07:12.954082+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795936032.9540997
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122195012966935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source title is ambiguous or too long",
-      "checked_at": "2026-11-28T19:08:41.921976+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795936121.921994
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122131549995277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-28T19:08:46.165882+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795936126.1658974
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "1621107203383737",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-12-11T21:37:25.788365+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797068245.7883894
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1693955236109800",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-11T22:04:47.786286+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797069887.786307
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1693907276114596",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-11T22:04:53.924764+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797069893.9247825
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1693843796120944",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 33.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T22:04:59.503384+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797069899.5034013
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1693832452788745",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 3.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T22:05:04.864774+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797069904.8647947
     }
   ]
 }
