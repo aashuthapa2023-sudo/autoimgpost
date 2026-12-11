@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:38:02.715684+00:00",
+  "updated_at": "2026-12-11T03:54:52.434706+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1593381172814122",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T13:08:21.013394+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795914501.0134094
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1213983617621314",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-28T13:08:46.079139+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1795914526.079154
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1678397697665554",
@@ -14655,15 +14637,6 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1634190115388975",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 13.1 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-10T11:36:04.025706+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796945764.0257244
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1516625216994968",
       "stage": "photo_extraction",
       "reason": "Blurry image detected: Sharpness variance 7.9 is below minimum threshold of 35.0",
@@ -14985,24 +14958,6 @@
       "checked_at": "2026-12-10T15:07:29.155854+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1796958449.1558723
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "1692236458956931",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 14.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-10T15:10:09.689599+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796958609.6896157
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122196911936935135",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 2.3 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-10T15:38:00.168770+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796960280.1687868
     },
     {
       "channel_id": "Life in Army Boots",
@@ -18000,6 +17955,51 @@
       "checked_at": "2026-12-11T03:38:02.715684+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797003482.715707
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1634190115388975",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 13.1 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T03:52:29.520476+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797004349.5204952
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1695265178654059",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 34.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T03:54:20.410593+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797004460.4106119
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "1695265178654059",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 34.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T03:54:46.173159+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797004486.1731791
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "1692236458956931",
+      "stage": "source_quality",
+      "reason": "Blurry image detected: Sharpness variance 14.0 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T03:54:46.406322+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797004486.4063425
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122196911936935135",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 2.3 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T03:54:52.434706+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797004492.4347248
     }
   ]
 }
