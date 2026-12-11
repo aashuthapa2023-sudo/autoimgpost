@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:08:07.961261+00:00",
+  "updated_at": "2026-12-11T19:34:53.413344+00:00",
   "rejections": [
     {
       "channel_id": "Daily Hollywood",
@@ -14843,15 +14843,6 @@
       "retry_after": 1796997866.834485
     },
     {
-      "channel_id": "nepal_speaks",
-      "post_id": "1692655849573072",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 11.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T02:36:54.486377+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796999814.4863954
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1517256270265196",
       "stage": "source_quality",
@@ -16407,15 +16398,6 @@
       "checked_at": "2026-12-11T14:06:12.332713+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1797000672.332726
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1605542954931277",
-      "stage": "source_image",
-      "reason": "Image is unavailable or corrupt",
-      "checked_at": "2026-12-11T14:06:12.526786+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1797000672.5267963
     },
     {
       "channel_id": "nepal_speaks",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-11T19:08:07.961261+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797059287.96128
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1692655849573072",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 11.0 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T19:34:43.103272+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797060883.1032898
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1605542954931277",
+      "stage": "duplicate_photo",
+      "reason": "Retained photograph was already published to this page",
+      "checked_at": "2026-12-11T19:34:53.413344+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797060893.4133635
     }
   ]
 }
