@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-11T07:06:34.365787+00:00",
+  "updated_at": "2026-12-11T07:37:15.777129+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195131172935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-28T14:41:19.786968+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795920079.7869844
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195116028935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T14:41:27.811388+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1795920087.8114028
-    },
     {
       "channel_id": "Life in Army Boots",
       "post_id": "122195096636935135",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-11T07:06:34.365787+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797015994.3657997
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1488094080130601",
+      "stage": "source_quality",
+      "reason": "Low resolution: 125x200px (25,000 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-11T07:37:15.313072+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797017835.3130894
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1487971450142864",
+      "stage": "source_quality",
+      "reason": "Low resolution: 300x300px (90,000 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-11T07:37:15.777129+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797017835.777148
     }
   ]
 }
