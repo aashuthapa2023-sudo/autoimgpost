@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:07:59.220022+00:00",
+  "updated_at": "2026-12-11T01:35:01.948562+00:00",
   "rejections": [
     {
       "channel_id": "US Army Fans AI",
@@ -14322,24 +14322,6 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1518663836791106",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-10T03:36:05.192912+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796916965.1929307
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1530945402222976",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-12-10T03:36:10.389691+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796916970.3897073
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1528479439136239",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
@@ -14463,42 +14445,6 @@
       "checked_at": "2026-12-10T07:06:20.372035+00:00",
       "policy_signature": "60a6ba0167a1798f",
       "retry_after": 1796929580.3720531
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518907286766761",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-10T07:35:14.406962+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796931314.4069815
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1531218125529037",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-10T07:35:17.553247+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796931317.5532649
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1531159405534909",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-12-10T07:35:20.730259+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796931320.7302818
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518736400117183",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.2 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-10T07:35:30.636746+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796931330.6367648
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-11T01:07:59.220022+00:00",
       "policy_signature": "51c812be1db27acd",
       "retry_after": 1796994479.2200413
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518907286766761",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-11T01:34:31.612975+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996071.612993
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1531218125529037",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-11T01:34:35.117912+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996075.117929
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1531159405534909",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-11T01:34:38.611804+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996078.611827
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518736400117183",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.2 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T01:34:48.664996+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996088.6650164
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518663836791106",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.0 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-11T01:34:58.601288+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996098.6013072
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1530945402222976",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-11T01:35:01.948562+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1796996101.9485793
     }
   ]
 }
