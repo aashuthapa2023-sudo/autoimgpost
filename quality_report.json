@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-12T02:05:31.277895+00:00",
+  "updated_at": "2026-12-12T02:37:00.510266+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1589544193039251",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T20:06:34.390105+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795939594.3901145
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1589530626373941",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T20:06:34.402274+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795939594.4022837
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1589515596375444",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T20:06:34.414512+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795939594.414521
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1589487083044962",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T20:06:34.426786+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795939594.4267957
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1616403563848311",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-28T20:09:10.999820+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1795939750.9998376
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1540123387987626",
@@ -15257,69 +15212,6 @@
       "retry_after": 1797039227.158341
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1183585794027881",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline is clipped at a source edge",
-      "checked_at": "2026-12-11T14:04:22.795985+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1797041062.7960012
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518907286766761",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-11T14:04:49.503424+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041089.5034397
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1531218125529037",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-11T14:04:55.323766+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041095.3237815
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1531159405534909",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-12-11T14:05:00.982340+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041100.9823582
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518736400117183",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.2 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T14:05:18.396127+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041118.3961442
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518663836791106",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 7.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T14:05:35.590396+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041135.5904136
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1530945402222976",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-12-11T14:05:41.350255+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797041141.35027
-    },
-    {
       "channel_id": "nepal_speaks",
       "post_id": "1608454724640100",
       "stage": "source_image",
@@ -18000,6 +17892,114 @@
       "checked_at": "2026-12-12T02:05:31.277895+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1797084331.2779148
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1183585794027881",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline is clipped at a source edge",
+      "checked_at": "2026-12-12T02:33:30.883436+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797086010.8834546
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518907286766761",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-12T02:33:51.257704+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086031.2577226
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1531218125529037",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:33:54.010910+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086034.0109274
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1531159405534909",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-12T02:33:56.719967+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086036.7199864
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518736400117183",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.2 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-12T02:34:04.804746+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086044.8047662
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518663836791106",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.0 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-12T02:34:12.966373+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086052.966394
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1530945402222976",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-12T02:34:15.802012+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797086055.8020298
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122197516796935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:35:50.762091+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797086150.76211
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1696326535214590",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:35:54.571630+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797086154.5716453
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122197516796935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:36:22.208128+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797086182.2081425
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "1696326535214590",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:36:25.874980+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797086185.8749952
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197516796935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:37:00.510266+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797086220.5102818
     }
   ]
 }
