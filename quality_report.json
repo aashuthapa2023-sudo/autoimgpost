@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:37:21.030688+00:00",
+  "updated_at": "2026-12-12T12:04:46.008179+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122131549995277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-29T00:09:27.776233+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1795954167.7762527
-    },
     {
       "channel_id": "Guardians of Liberty",
       "post_id": "1472112418395434",
@@ -15131,24 +15122,6 @@
       "retry_after": 1797073683.1316347
     },
     {
-      "channel_id": "daily_netflix",
-      "post_id": "1642231261041144",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.4 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T23:34:43.240616+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1797075283.2406332
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1636563398484980",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 12.5 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T23:34:48.405293+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1797075288.4053092
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1530473952270121",
       "stage": "topic_or_caption",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-12T11:37:21.030688+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797118641.0307062
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1642231261041144",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 5.4 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-12T12:03:59.864859+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797120239.8648858
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1636563398484980",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 12.5 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-12T12:04:05.047497+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797120245.047521
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1609776054507967",
+      "stage": "source_language",
+      "reason": "Source caption does not match the page language",
+      "checked_at": "2026-12-12T12:04:46.008179+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797120286.008203
     }
   ]
 }
