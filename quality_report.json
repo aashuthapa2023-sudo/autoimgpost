@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-12T01:38:45.674322+00:00",
+  "updated_at": "2026-12-12T02:05:31.277895+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1589559936371010",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-28T20:06:34.377937+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795939594.3779473
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1589544193039251",
@@ -15266,24 +15257,6 @@
       "retry_after": 1797039227.158341
     },
     {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1519032013420955",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-12-11T13:34:21.872158+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797039261.8721836
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518969016760588",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 26.3 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-11T13:34:31.171044+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797039271.1710644
-    },
-    {
       "channel_id": "daily_netflix",
       "post_id": "1183585794027881",
       "stage": "content_or_layout",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-12T01:38:45.674322+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797082725.6743393
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1519032013420955",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-12T02:04:44.010327+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797084284.010347
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1518969016760588",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 26.3 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-12T02:04:53.662357+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797084293.6623726
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1609178387901067",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-12T02:05:31.277895+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797084331.2779148
     }
   ]
 }
