@@ -1,69 +1,6 @@
 {
-  "updated_at": "2026-12-13T13:37:11.616461+00:00",
+  "updated_at": "2026-12-13T14:06:50.702172+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1505491388108351",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-11-29T10:35:53.299319+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991753.2993371
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1503339584990198",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 4.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T10:36:11.064888+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991771.0649076
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1501453845178772",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 6.3 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T10:36:28.847430+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991788.8474488
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1689149419918862",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-11-29T10:37:20.652741+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991840.6527617
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1688997566600714",
-      "stage": "content_or_layout",
-      "reason": "Source text or logo remains inside the photo; skipping to preserve the subject",
-      "checked_at": "2026-11-29T10:37:28.678471+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991848.67849
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1503345268322963",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 8.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T10:37:46.051608+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795991866.0516288
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1590962589564078",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-29T11:07:45.022155+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1795993665.0221634
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1540957597904205",
@@ -18000,6 +17937,69 @@
       "checked_at": "2026-12-13T13:37:11.616461+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797212231.6164818
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1522847473039409",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T14:05:01.605293+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797213901.6053107
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696410915864232",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 18.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-13T14:05:44.825636+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797213944.8256533
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696354472536543",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 18.6 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-13T14:05:55.502134+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797213955.5021513
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696284345876889",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T14:06:08.725451+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797213968.7254686
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696219009216756",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline is clipped at a source edge",
+      "checked_at": "2026-12-13T14:06:26.081008+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797213986.0810256
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696196592552331",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 23.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-13T14:06:36.972253+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797213996.9722724
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696150919223565",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-13T14:06:50.702172+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797214010.7021897
     }
   ]
 }
