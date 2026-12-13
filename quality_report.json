@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-13T17:07:23.467492+00:00",
+  "updated_at": "2026-12-13T17:38:58.276996+00:00",
   "rejections": [
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1503345268322963",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 8.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T11:36:35.404340+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795995395.404357
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1620358650105455",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-29T11:36:40.407966+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1795995400.4079864
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1516713373646179",
@@ -15563,60 +15545,6 @@
       "retry_after": 1797179715.4799826
     },
     {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122197665404935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source title is ambiguous or too long",
-      "checked_at": "2026-12-13T05:36:49.461763+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183409.4617767
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133109581277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T05:36:52.898923+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183412.8989491
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122197527074935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T05:36:56.388063+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183416.388084
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122197521620935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T05:36:59.891263+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183419.89128
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133063219277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T05:37:03.349238+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183423.349255
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122197456604935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T05:37:06.745945+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797183426.7459655
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1534000335250816",
       "stage": "content_or_layout",
@@ -18000,6 +17928,78 @@
       "checked_at": "2026-12-13T17:07:23.467492+00:00",
       "policy_signature": "51c812be1db27acd",
       "retry_after": 1797224843.4675117
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1640439041430749",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-13T17:34:48.582198+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797226488.582217
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1640439041430749",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-13T17:35:20.468373+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797226520.4683928
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197665404935135",
+      "stage": "content_or_layout",
+      "reason": "Removed source title is ambiguous or too long",
+      "checked_at": "2026-12-13T17:38:27.476206+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226707.4762228
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133109581277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T17:38:33.667125+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226713.6671407
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197527074935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T17:38:39.804151+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226719.804169
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197521620935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T17:38:46.028652+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226726.0286686
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133063219277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T17:38:52.173798+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226732.1738138
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197456604935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-13T17:38:58.276996+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797226738.277013
     }
   ]
 }
