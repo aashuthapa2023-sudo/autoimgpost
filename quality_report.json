@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:08:46.553200+00:00",
+  "updated_at": "2026-12-14T00:36:34.800261+00:00",
   "rejections": [
     {
       "channel_id": "Daily Hollywood",
@@ -15501,24 +15501,6 @@
     },
     {
       "channel_id": "US Army Fans AI",
-      "post_id": "122197381334935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T10:35:54.192706+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797201354.1927254
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "1638025615025229",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T10:36:03.619426+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797201363.619446
-    },
-    {
-      "channel_id": "US Army Fans AI",
       "post_id": "1695265178654059",
       "stage": "source_quality",
       "reason": "Blurry image detected: Sharpness variance 34.5 is below minimum threshold of 35.0",
@@ -15579,15 +15561,6 @@
       "checked_at": "2026-12-13T11:34:30.776291+00:00",
       "policy_signature": "60a6ba0167a1798f",
       "retry_after": 1797204870.7763052
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1644483030815967",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 18.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-13T12:34:12.173383+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1797208452.1734002
     },
     {
       "channel_id": "daily_netflix",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-14T00:08:46.553200+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797250126.5532176
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1644483030815967",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 18.7 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-14T00:34:32.497451+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797251672.4974751
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122197381334935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-14T00:36:29.689364+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797251789.6893854
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1638025615025229",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-14T00:36:34.800261+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797251794.800279
     }
   ]
 }
