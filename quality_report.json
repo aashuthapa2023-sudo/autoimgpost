@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-14T14:38:35.175489+00:00",
+  "updated_at": "2026-12-14T15:04:13.024162+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1591609272832743",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T01:36:47.813976+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796045807.8139858
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1541131094553522",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-14T14:38:35.175489+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797302315.175506
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1186926240360503",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-14T15:04:13.024162+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797303853.0241814
     }
   ]
 }
