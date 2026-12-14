@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-14T01:07:00.204279+00:00",
+  "updated_at": "2026-12-14T01:36:04.178034+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1679474294224561",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 8.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-11-29T16:08:20.206082+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796011700.206098
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1679441544227836",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-11-29T16:08:31.173210+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796011711.1732242
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1215405220812487",
@@ -15212,15 +15194,6 @@
       "retry_after": 1797179715.4799826
     },
     {
-      "channel_id": "nepal_speaks",
-      "post_id": "1610727421079497",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-13T07:05:40.439685+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1797188740.4397037
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "122197321976935135",
       "stage": "content_or_layout",
@@ -15383,15 +15356,6 @@
       "retry_after": 1797194123.626389
     },
     {
-      "channel_id": "nepal_speaks",
-      "post_id": "1696131752558815",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline is clipped at a source edge",
-      "checked_at": "2026-12-13T08:36:11.228339+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1797194171.2283535
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122197345688935135",
       "stage": "topic_or_caption",
@@ -15435,15 +15399,6 @@
       "checked_at": "2026-12-13T09:07:13.600355+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797196033.6003733
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1610876514397921",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-13T10:04:59.113571+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1797199499.1135895
     },
     {
       "channel_id": "US Army Fans AI",
@@ -15525,15 +15480,6 @@
       "checked_at": "2026-12-13T12:35:49.187387+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1797208549.187403
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122129637279298539",
-      "stage": "content_or_layout",
-      "reason": "Source graphics leave too little usable photograph",
-      "checked_at": "2026-12-13T13:05:47.320306+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797210347.3203235
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -18000,6 +17946,60 @@
       "checked_at": "2026-12-14T01:07:00.204279+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797253620.204299
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1645706314026972",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-14T01:33:58.638171+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797255238.6381953
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1610876514397921",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-14T01:34:55.442037+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797255295.442059
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1696131752558815",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline is clipped at a source edge",
+      "checked_at": "2026-12-14T01:35:03.647722+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797255303.6477427
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1610727421079497",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-14T01:35:14.439224+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797255314.439248
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1695457562626234",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-14T01:35:20.925838+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797255320.9258604
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122129637279298539",
+      "stage": "content_or_layout",
+      "reason": "Source graphics leave too little usable photograph",
+      "checked_at": "2026-12-14T01:36:04.178034+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797255364.1780562
     }
   ]
 }
