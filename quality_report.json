@@ -1,24 +1,6 @@
 {
-  "updated_at": "2026-12-15T22:07:20.113798+00:00",
+  "updated_at": "2026-12-15T22:13:19.261971+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1680756034096387",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-11-30T11:06:19.132343+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796079979.1323605
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1680712217434102",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-11-30T11:06:26.088505+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796079986.0885236
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1542181041115194",
@@ -18000,6 +17982,24 @@
       "checked_at": "2026-12-15T22:07:20.113798+00:00",
       "policy_signature": "51c812be1db27acd",
       "retry_after": 1797415640.1138165
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1642957667845553",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-15T22:13:09.380619+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797415989.3806446
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1525374789453344",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 4.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-15T22:13:19.261971+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797415999.2619917
     }
   ]
 }
