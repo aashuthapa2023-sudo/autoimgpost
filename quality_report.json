@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-16T22:37:20.826447+00:00",
+  "updated_at": "2026-12-16T23:07:35.688026+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195453894935135",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-12-01T02:37:21.888040+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796135841.888062
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122131746969277454",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 12.8 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T02:37:25.833673+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796135845.8336902
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1595512095934363",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T03:04:56.996670+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796137496.9966924
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "1624429246384866",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-16T22:37:20.826447+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797503840.826464
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122198171522935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-16T23:06:38.292066+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797505598.2920792
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198171522935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-16T23:07:03.688323+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797505623.688337
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122198171522935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-16T23:07:35.688026+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797505655.6880376
     }
   ]
 }
