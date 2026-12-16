@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:07:17.910943+00:00",
+  "updated_at": "2026-12-16T20:37:31.218295+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "1682207879959789",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 18.0 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-01T02:08:43.717701+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796134123.7177231
-    },
     {
       "channel_id": "nepal_speaks",
       "post_id": "1680815057423818",
@@ -15915,24 +15906,6 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "122197866116935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-16T08:10:21.383202+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797451821.3832188
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133403521277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-16T08:10:27.127440+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797451827.1274598
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "1490901759849833",
       "stage": "content_or_layout",
       "reason": "Source frame would crop a face; choose another image",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-16T20:07:17.910943+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797494837.910963
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1538111384839711",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T20:34:37.178309+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797496477.1783245
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197866116935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-16T20:37:25.265115+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797496645.2651262
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133403521277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T20:37:31.218295+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797496651.21831
     }
   ]
 }
