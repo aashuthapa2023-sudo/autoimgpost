@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-16T19:39:10.638130+00:00",
+  "updated_at": "2026-12-16T20:07:17.910943+00:00",
   "rejections": [
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122195502608935135",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-01T02:08:42.961271+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1796134122.9612906
-    },
     {
       "channel_id": "Life in Army Boots",
       "post_id": "1682207879959789",
@@ -18000,6 +17991,15 @@
       "checked_at": "2026-12-16T19:39:10.638130+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797493150.6381476
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122198148272935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-16T20:07:17.910943+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797494837.910963
     }
   ]
 }
