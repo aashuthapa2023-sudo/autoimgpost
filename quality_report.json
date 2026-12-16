@@ -1,33 +1,6 @@
 {
-  "updated_at": "2026-12-16T21:08:11.225989+00:00",
+  "updated_at": "2026-12-16T21:36:56.718829+00:00",
   "rejections": [
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1194841126376474",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T02:35:00.725024+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796135700.7250433
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1194811049712815",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T02:35:08.367843+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796135708.3678615
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1194804616380125",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T02:35:15.968555+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796135715.9685745
-    },
     {
       "channel_id": "US Army Fans AI",
       "post_id": "1682797376567506",
@@ -18000,6 +17973,33 @@
       "checked_at": "2026-12-16T21:08:11.225989+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797498491.2260096
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122198148272935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-16T21:36:06.773599+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797500166.7736175
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "1641390328016301",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-16T21:36:11.611470+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797500171.611492
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198148272935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-16T21:36:56.718829+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797500216.7188501
     }
   ]
 }
