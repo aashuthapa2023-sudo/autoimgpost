@@ -1,60 +1,6 @@
 {
-  "updated_at": "2026-12-16T07:36:56.939451+00:00",
+  "updated_at": "2026-12-16T08:10:31.593723+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1541188517881113",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:01.899572+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796090701.8995824
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1591660246160979",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:01.909724+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796090701.9097338
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1591646986162305",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:01.919787+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796090701.9197967
-    },
-    {
-      "channel_id": "Music Store",
-      "post_id": "1591640486162955",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:01.930384+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796090701.9303951
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518347986816051",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:19.348196+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796090719.3482044
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1518318183485698",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T14:05:19.358001+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796090719.3580096
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1518281396822710",
@@ -15735,33 +15681,6 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "122197866116935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-15T19:37:26.883735+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797406646.8837464
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133403521277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-15T19:37:30.333454+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797406650.3334744
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1490901759849833",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-12-15T19:37:32.851628+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797406652.8516438
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "122197665404935135",
       "stage": "content_or_layout",
       "reason": "Removed source title is ambiguous or too long",
@@ -18000,6 +17919,87 @@
       "checked_at": "2026-12-16T07:36:56.939451+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1797449816.93947
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1699415338897123",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 29.8 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-16T08:06:38.757587+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451598.7576075
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1614079324077640",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T08:06:53.765545+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451613.7655656
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1699384942233496",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-16T08:07:06.056416+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451626.0564332
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1614059797412926",
+      "stage": "duplicate_photo",
+      "reason": "Retained photograph was already published to this page",
+      "checked_at": "2026-12-16T08:07:20.983273+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451640.9832892
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1614039204081652",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-16T08:07:39.203946+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451659.2039654
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1699013988937258",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T08:07:48.425652+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797451668.4256713
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122197866116935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-16T08:10:21.383202+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797451821.3832188
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133403521277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T08:10:27.127440+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797451827.1274598
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1490901759849833",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-16T08:10:31.593723+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797451831.5937386
     }
   ]
 }
