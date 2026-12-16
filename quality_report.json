@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-15T23:38:16.975675+00:00",
+  "updated_at": "2026-12-16T00:06:35.073180+00:00",
   "rejections": [
-    {
-      "channel_id": "Music Store",
-      "post_id": "1520330263284490",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-11-30T11:34:58.071588+00:00",
-      "policy_signature": "76b1e04e7afade22",
-      "retry_after": 1796081698.0716047
-    },
     {
       "channel_id": "Music Store",
       "post_id": "1520313799952803",
@@ -15780,33 +15771,6 @@
     },
     {
       "channel_id": "US Army Fans AI",
-      "post_id": "122197760696935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-15T11:36:54.695164+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797377814.69518
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122133214461277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-15T11:37:00.441285+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797377820.4413013
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122197743296935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-15T12:06:18.736638+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797379578.7366545
-    },
-    {
-      "channel_id": "US Army Fans AI",
       "post_id": "122133207843277454",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
@@ -18000,6 +17964,42 @@
       "checked_at": "2026-12-15T23:38:16.975675+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797421096.975686
+    },
+    {
+      "channel_id": "daily_netflix",
+      "post_id": "1647753767155560",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-16T00:04:23.489241+00:00",
+      "policy_signature": "60a6ba0167a1798f",
+      "retry_after": 1797422663.4892628
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122197760696935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T00:06:28.167251+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797422788.1672757
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122133214461277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T00:06:31.683307+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797422791.6833339
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122197743296935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-16T00:06:35.073180+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797422795.0732038
     }
   ]
 }
