@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:39:17.048220+00:00",
+  "updated_at": "2026-12-17T00:07:31.089864+00:00",
   "rejections": [
     {
       "channel_id": "US Army Fans AI",
@@ -14222,15 +14222,6 @@
       "retry_after": 1797345775.8955817
     },
     {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1524428409547982",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-15T04:04:32.624256+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797350672.6242762
-    },
-    {
       "channel_id": "nepal_speaks",
       "post_id": "1612935374192035",
       "stage": "content_or_layout",
@@ -15150,51 +15141,6 @@
     },
     {
       "channel_id": "Daily Hollywood",
-      "post_id": "1525163129474510",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-12-16T01:05:04.375108+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797426304.3751233
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1536863148297868",
-      "stage": "content_or_layout",
-      "reason": "Source frame has no verified publisher anchor",
-      "checked_at": "2026-12-16T01:05:10.189193+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797426310.1892126
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1536820324968817",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-12-16T01:05:16.004063+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797426316.00408
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1524592969531526",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 12.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-16T01:05:33.119129+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797426333.1191483
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1524485536208936",
-      "stage": "content_or_layout",
-      "reason": "Source frame would crop a face; choose another image",
-      "checked_at": "2026-12-16T01:05:50.439841+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797426350.4398563
-    },
-    {
-      "channel_id": "Daily Hollywood",
       "post_id": "1524059229584900",
       "stage": "photo_extraction",
       "reason": "Blurry image detected: Sharpness variance 4.4 is below minimum threshold of 35.0",
@@ -16050,39 +15996,12 @@
     },
     {
       "channel_id": "oceans_secret",
-      "post_id": "122129759547298539",
-      "stage": "content_or_layout",
-      "reason": "Source graphics leave too little usable photograph",
-      "checked_at": "2026-12-16T12:06:30.109968+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797465990.1099865
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122129749389298539",
-      "stage": "content_or_layout",
-      "reason": "Source graphics leave too little usable photograph",
-      "checked_at": "2026-12-16T12:06:36.056618+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797465996.0566516
-    },
-    {
-      "channel_id": "oceans_secret",
       "post_id": "122129642949298539",
       "stage": "photo_extraction",
       "reason": "Blurry image detected: Sharpness variance 8.1 is below minimum threshold of 35.0",
       "checked_at": "2026-12-16T12:06:41.781654+00:00",
       "policy_signature": "c295b18b43236d9c",
       "retry_after": 1797466001.7816706
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122197890554935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-16T12:07:22.732677+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797466042.7326896
     },
     {
       "channel_id": "US Army Fans AI",
@@ -18000,6 +17919,87 @@
       "checked_at": "2026-12-16T23:39:17.048220+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797507557.0482383
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1525163129474510",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-17T00:05:14.424481+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509114.424504
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1536863148297868",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-17T00:05:18.152677+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509118.1526966
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1536820324968817",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-17T00:05:21.831542+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509121.8315635
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1524592969531526",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 12.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-17T00:05:32.739876+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509132.7398975
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1524485536208936",
+      "stage": "content_or_layout",
+      "reason": "Source frame would crop a face; choose another image",
+      "checked_at": "2026-12-17T00:05:43.737817+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509143.7378366
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1524428409547982",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-17T00:05:47.226306+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797509147.2263277
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122129759547298539",
+      "stage": "content_or_layout",
+      "reason": "Source graphics leave too little usable photograph",
+      "checked_at": "2026-12-17T00:06:46.588660+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797509206.5886843
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122129749389298539",
+      "stage": "content_or_layout",
+      "reason": "Source graphics leave too little usable photograph",
+      "checked_at": "2026-12-17T00:06:53.277567+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797509213.2775908
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122197890554935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-17T00:07:31.089864+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797509251.0898817
     }
   ]
 }
