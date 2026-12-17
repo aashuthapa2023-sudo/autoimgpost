@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:11:42.765295+00:00",
+  "updated_at": "2026-12-17T09:37:21.145880+00:00",
   "rejections": [
     {
       "channel_id": "Guardians of Liberty",
@@ -13232,15 +13232,6 @@
       "retry_after": 1797298563.5195582
     },
     {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1641408378000482",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-14T14:05:19.073463+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797300319.0734792
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122197456604935135",
       "stage": "content_or_layout",
@@ -13302,24 +13293,6 @@
       "checked_at": "2026-12-14T16:05:30.839192+00:00",
       "policy_signature": "4d68babce634874c",
       "retry_after": 1797307530.8392098
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1535918675058982",
-      "stage": "content_or_layout",
-      "reason": "Source headline needs a proved nonempty removed panel",
-      "checked_at": "2026-12-14T17:05:21.504212+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797311121.5042307
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1523811226276367",
-      "stage": "duplicate_photo",
-      "reason": "Source image was already published to this page",
-      "checked_at": "2026-12-14T17:05:21.930257+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797311121.9302735
     },
     {
       "channel_id": "nepal_speaks",
@@ -14970,15 +14943,6 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122133403521277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-16T07:36:53.458637+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797449813.4586544
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "122133191757277454",
       "stage": "content_or_layout",
       "reason": "Unknown source lettering or watermark overlaps the subject",
@@ -15455,15 +15419,6 @@
       "retry_after": 1797475093.978333
     },
     {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122133469629277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-16T15:36:29.376751+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797478589.3767655
-    },
-    {
       "channel_id": "Daily Hollywood",
       "post_id": "1535497028434480",
       "stage": "topic_or_caption",
@@ -15579,33 +15534,6 @@
       "checked_at": "2026-12-16T16:06:01.777379+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1797480361.777395
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198058806935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-16T16:08:52.463521+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797480532.4635391
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198055248935135",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-16T16:08:58.245390+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797480538.2454057
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "1700529218127655",
-      "stage": "source_quality",
-      "reason": "Low resolution: 447x447px (199,809 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-16T16:08:58.491087+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797480538.4911025
     },
     {
       "channel_id": "Life in Army Boots",
@@ -15876,15 +15804,6 @@
       "checked_at": "2026-12-16T21:36:11.611470+00:00",
       "policy_signature": "51c812be1db27acd",
       "retry_after": 1797500171.611492
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198148272935135",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
-      "checked_at": "2026-12-16T21:36:56.718829+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797500216.7188501
     },
     {
       "channel_id": "daily_netflix",
@@ -18000,6 +17919,87 @@
       "checked_at": "2026-12-17T09:11:42.765295+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797541902.7653124
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1641408378000482",
+      "stage": "content_or_layout",
+      "reason": "Removed source headline contains uncertain OCR words",
+      "checked_at": "2026-12-17T09:35:00.155991+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797543300.156015
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1535918675058982",
+      "stage": "content_or_layout",
+      "reason": "Source headline needs a proved nonempty removed panel",
+      "checked_at": "2026-12-17T09:35:03.532642+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797543303.5326617
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1523811226276367",
+      "stage": "duplicate_photo",
+      "reason": "Source image was already published to this page",
+      "checked_at": "2026-12-17T09:35:03.952338+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797543303.9523587
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198148272935135",
+      "stage": "content_or_layout",
+      "reason": "Complete source-panel headline did not pass caption grounding: Model output changed observable source facts",
+      "checked_at": "2026-12-17T09:37:06.543004+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543426.543026
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133469629277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T09:37:10.127132+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543430.1271505
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198058806935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T09:37:13.571449+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543433.5714676
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198055248935135",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T09:37:17.075837+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543437.0758579
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "1700529218127655",
+      "stage": "source_quality",
+      "reason": "Low resolution: 447x447px (199,809 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-17T09:37:17.485341+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543437.4853609
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133403521277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T09:37:21.145880+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797543441.145901
     }
   ]
 }
