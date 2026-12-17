@@ -1,69 +1,6 @@
 {
-  "updated_at": "2026-12-17T06:35:07.151473+00:00",
+  "updated_at": "2026-12-17T07:08:13.053346+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1475214961418513",
-      "stage": "source_quality",
-      "reason": "Low resolution: 423x423px (178,929 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-01T10:38:34.260208+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796164714.2602286
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1623021069839213",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-01T11:03:35.316689+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796166215.3166962
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1623021069839213",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-01T11:04:04.172672+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796166244.1726787
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1195786479615272",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T11:38:03.744944+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796168283.744963
-    },
-    {
-      "channel_id": "nepal_speaks",
-      "post_id": "1195771742950079",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-01T11:38:17.567001+00:00",
-      "policy_signature": "4d68babce634874c",
-      "retry_after": 1796168297.5670178
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "1475102704763072",
-      "stage": "source_quality",
-      "reason": "Low resolution: 240x204px (48,960 pixels; minimum required is 500px short-edge & 350,000px area)",
-      "checked_at": "2026-12-01T12:10:28.807708+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796170228.80772
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122195453894935135",
-      "stage": "content_or_layout",
-      "reason": "Complete source-panel headline did not pass caption grounding: Model output is incomplete or too verbose",
-      "checked_at": "2026-12-01T12:10:33.470905+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796170233.4709227
-    },
     {
       "channel_id": "Guardians of Liberty",
       "post_id": "1474743484798994",
@@ -15896,24 +15833,6 @@
       "retry_after": 1797487697.76301
     },
     {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1538259004824949",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-16T18:34:57.992831+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797489297.9928424
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1526140212710135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-16T18:34:58.010432+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797489298.0104444
-    },
-    {
       "channel_id": "daily_netflix",
       "post_id": "1648463650417905",
       "stage": "content_or_layout",
@@ -18000,6 +17919,87 @@
       "checked_at": "2026-12-17T06:35:07.151473+00:00",
       "policy_signature": "e71458db959ad8b1",
       "retry_after": 1797532507.151493
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1538259004824949",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-17T07:05:00.153062+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797534300.1530757
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1526140212710135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-17T07:05:00.166283+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797534300.1662958
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1526339962690160",
+      "stage": "content_or_layout",
+      "reason": "Source frame has no verified publisher anchor",
+      "checked_at": "2026-12-17T07:05:07.097299+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797534307.0973186
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1494451379494871",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T07:08:02.858050+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534482.8580697
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1494329019507107",
+      "stage": "source_quality",
+      "reason": "Low resolution: 188x216px (40,608 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-17T07:08:03.197730+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534483.197742
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1494189276187748",
+      "stage": "source_quality",
+      "reason": "Low resolution: 564x564px (318,096 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-17T07:08:03.526021+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534483.5260339
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1493982492875093",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-17T07:08:12.260179+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534492.2601984
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1493506072922735",
+      "stage": "source_quality",
+      "reason": "Low resolution: 597x468px (279,396 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-17T07:08:12.665234+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534492.665247
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1493437982929544",
+      "stage": "source_quality",
+      "reason": "Low resolution: 490x350px (171,500 pixels; minimum required is 500px short-edge & 350,000px area)",
+      "checked_at": "2026-12-17T07:08:13.053346+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797534493.0533605
     }
   ]
 }
