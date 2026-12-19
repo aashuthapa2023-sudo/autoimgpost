@@ -1,78 +1,6 @@
 {
-  "updated_at": "2026-12-19T05:10:34.478535+00:00",
+  "updated_at": "2026-12-19T05:40:03.374990+00:00",
   "rejections": [
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132027649277454",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 5.7 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-03T23:07:51.298438+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796382471.298459
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1521933713124145",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-04T01:13:52.959182+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796390032.9591916
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1521983356452514",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-04T02:05:14.981179+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1796393114.9811957
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1626028152871838",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 9.8 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-04T03:34:59.781576+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796398499.7816002
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1625968522877801",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-04T03:35:06.034745+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796398506.0347676
-    },
-    {
-      "channel_id": "daily_netflix",
-      "post_id": "1625961312878522",
-      "stage": "photo_extraction",
-      "reason": "Blurry image detected: Sharpness variance 27.6 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-04T04:04:21.171327+00:00",
-      "policy_signature": "60a6ba0167a1798f",
-      "retry_after": 1796400261.1713443
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122147341527240703",
-      "stage": "source_quality",
-      "reason": "Blurry image detected: Sharpness variance 18.9 is below minimum threshold of 35.0",
-      "checked_at": "2026-12-04T04:05:53.648542+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1796400353.6485615
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122132047353277454",
-      "stage": "content_or_layout",
-      "reason": "Removed source headline contains uncertain OCR words",
-      "checked_at": "2026-12-04T04:07:48.190099+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1796400468.1901176
-    },
     {
       "channel_id": "Daily Hollywood",
       "post_id": "1522352839748899",
@@ -15536,105 +15464,6 @@
       "retry_after": 1797655299.5001645
     },
     {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1539086284742221",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:42.944941+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656742.944949
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1539027064748143",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:42.959429+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656742.9594383
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1527071869283636",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:42.973287+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656742.9732964
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1527013795956110",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:42.986778+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656742.9867892
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1538610064789843",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:43.000359+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656743.0003688
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1538589531458563",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:43.013785+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656743.0137944
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1538532781464238",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:43.027336+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656743.027345
-    },
-    {
-      "channel_id": "Daily Hollywood",
-      "post_id": "1526565366000953",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:05:43.040717+00:00",
-      "policy_signature": "e71458db959ad8b1",
-      "retry_after": 1797656743.0407252
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122133607101277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:09:45.906905+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797656985.906913
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122198268446935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:09:45.920662+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797656985.9206734
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122133485271277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:09:45.945335+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797656985.9453533
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122198068136935135",
       "stage": "topic_or_caption",
@@ -15651,24 +15480,6 @@
       "checked_at": "2026-12-18T17:09:45.972148+00:00",
       "policy_signature": "51c812be1db27acd",
       "retry_after": 1797656985.9721577
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122133588807277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-18T17:09:51.675584+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797656991.6755993
-    },
-    {
-      "channel_id": "US Army Fans AI",
-      "post_id": "122133503451277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-18T17:09:57.146671+00:00",
-      "policy_signature": "51c812be1db27acd",
-      "retry_after": 1797656997.1466873
     },
     {
       "channel_id": "US Army Fans AI",
@@ -15708,57 +15519,12 @@
     },
     {
       "channel_id": "Life in Army Boots",
-      "post_id": "122133607101277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:10:56.130959+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657056.1309664
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198268446935135",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:10:56.144594+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657056.1446023
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122133485271277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:10:56.167195+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657056.1672034
-    },
-    {
-      "channel_id": "Life in Army Boots",
       "post_id": "122198068136935135",
       "stage": "topic_or_caption",
       "reason": "Source caption is missing, context-free or outside this page topic",
       "checked_at": "2026-12-18T17:10:56.180199+00:00",
       "policy_signature": "e785af4341c904b4",
       "retry_after": 1797657056.1802087
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122133588807277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-18T17:11:19.752357+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657079.7523725
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133485271277454",
-      "stage": "topic_or_caption",
-      "reason": "Source caption is missing, context-free or outside this page topic",
-      "checked_at": "2026-12-18T17:11:59.798934+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657119.7989452
     },
     {
       "channel_id": "Guardians of Liberty",
@@ -15768,15 +15534,6 @@
       "checked_at": "2026-12-18T17:11:59.813952+00:00",
       "policy_signature": "c6efe068d93156f8",
       "retry_after": 1797657119.8139668
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133588807277454",
-      "stage": "content_or_layout",
-      "reason": "Unknown source lettering or watermark overlaps the subject",
-      "checked_at": "2026-12-18T17:12:24.153806+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657144.1538205
     },
     {
       "channel_id": "Daily Hollywood",
@@ -17777,42 +17534,6 @@
       "retry_after": 1797657684.1514413
     },
     {
-      "channel_id": "oceans_secret",
-      "post_id": "122126543355320544",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:07:02.851102+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797657722.8511245
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122126526855320544",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:07:14.053543+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797657734.0535662
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122126462571320544",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:07:23.242675+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797657743.242697
-    },
-    {
-      "channel_id": "oceans_secret",
-      "post_id": "122130005529298539",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:07:31.323539+00:00",
-      "policy_signature": "c295b18b43236d9c",
-      "retry_after": 1797657751.3235574
-    },
-    {
       "channel_id": "US Army Fans AI",
       "post_id": "122198201558935135",
       "stage": "topic_or_caption",
@@ -17885,42 +17606,6 @@
       "retry_after": 1797700142.6967807
     },
     {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122133698547277454",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:09:08.314900+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657848.3149223
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198422310935135",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:09:13.883453+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657853.8834732
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122133662673277454",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:09:19.913190+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657859.9132147
-    },
-    {
-      "channel_id": "Life in Army Boots",
-      "post_id": "122198286290935135",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:09:28.069138+00:00",
-      "policy_signature": "e785af4341c904b4",
-      "retry_after": 1797657868.069161
-    },
-    {
       "channel_id": "Guardians of Liberty",
       "post_id": "122133607101277454",
       "stage": "topic_or_caption",
@@ -17949,33 +17634,6 @@
     },
     {
       "channel_id": "Guardians of Liberty",
-      "post_id": "1496463269293682",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:10:09.095233+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657909.095255
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122133698547277454",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:10:14.581379+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657914.581398
-    },
-    {
-      "channel_id": "Guardians of Liberty",
-      "post_id": "122198422310935135",
-      "stage": "transient_processing",
-      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:10:20.123347+00:00",
-      "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657920.1233673
-    },
-    {
-      "channel_id": "Guardians of Liberty",
       "post_id": "1496206425986033",
       "stage": "source_quality",
       "reason": "Low resolution: 324x304px (98,496 pixels; minimum required is 500px short-edge & 350,000px area)",
@@ -17984,22 +17642,364 @@
       "retry_after": 1797700220.3865213
     },
     {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1539086284742221",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.911605+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.9116178
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1539027064748143",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.926236+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.9262471
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1527071869283636",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.940419+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.940429
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1527013795956110",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.954472+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.954482
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1538610064789843",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.968497+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.9685073
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1538589531458563",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.982163+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.9821744
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1538532781464238",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:19.996116+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701659.9961264
+    },
+    {
+      "channel_id": "Daily Hollywood",
+      "post_id": "1526565366000953",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:34:20.009787+00:00",
+      "policy_signature": "e71458db959ad8b1",
+      "retry_after": 1797701660.0097983
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703159055189418",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 24.2 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-19T05:34:56.433898+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797701696.4339197
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703128358525821",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:35:05.401763+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797659405.4017854
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703090285196295",
+      "stage": "photo_extraction",
+      "reason": "Blurry image detected: Sharpness variance 7.9 is below minimum threshold of 35.0",
+      "checked_at": "2026-12-19T05:35:12.372001+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797701712.372019
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703057931866197",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:35:20.940744+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797701720.9407651
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703029518535705",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:35:29.998396+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797659429.9984179
+    },
+    {
+      "channel_id": "nepal_speaks",
+      "post_id": "1703007298537927",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:35:36.722221+00:00",
+      "policy_signature": "4d68babce634874c",
+      "retry_after": 1797701736.722243
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122130118929298539",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:36:18.495700+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659478.4957218
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122130105621298539",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:36:27.070598+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659487.0706186
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122126543355320544",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:36:36.685549+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659496.685571
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122126526855320544",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:36:47.974556+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659507.9745786
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122126462571320544",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:36:57.594234+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659517.594257
+    },
+    {
+      "channel_id": "oceans_secret",
+      "post_id": "122130005529298539",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:37:05.913079+00:00",
+      "policy_signature": "c295b18b43236d9c",
+      "retry_after": 1797659525.9131057
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122133607101277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:37:44.729135+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797701864.729151
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122198268446935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:37:44.745120+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797701864.7451348
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122133485271277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:37:44.760819+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797701864.7608342
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122133588807277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:37:48.477606+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797701868.477623
+    },
+    {
+      "channel_id": "US Army Fans AI",
+      "post_id": "122133503451277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:37:52.229226+00:00",
+      "policy_signature": "51c812be1db27acd",
+      "retry_after": 1797701872.2292438
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133607101277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:38:18.761921+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797701898.7619333
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198268446935135",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:38:18.776201+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797701898.7762136
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133485271277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:38:18.790050+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797701898.7900615
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133698547277454",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:38:24.703790+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797659604.7038136
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198422310935135",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:38:30.223321+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797659610.2233431
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133662673277454",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:38:36.086992+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797659616.0870163
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122198286290935135",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:38:44.289674+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797659624.289695
+    },
+    {
+      "channel_id": "Life in Army Boots",
+      "post_id": "122133588807277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:38:48.100762+00:00",
+      "policy_signature": "e785af4341c904b4",
+      "retry_after": 1797701928.1007788
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133485271277454",
+      "stage": "topic_or_caption",
+      "reason": "Source caption is missing, context-free or outside this page topic",
+      "checked_at": "2026-12-19T05:39:29.103301+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797701969.103316
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "1496463269293682",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:39:34.090392+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797659674.0904133
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133698547277454",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:39:40.056144+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797659680.0561674
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122198422310935135",
+      "stage": "transient_processing",
+      "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
+      "checked_at": "2026-12-19T05:39:45.534224+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797659685.534246
+    },
+    {
       "channel_id": "Guardians of Liberty",
       "post_id": "122133662673277454",
       "stage": "transient_processing",
       "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:10:26.366147+00:00",
+      "checked_at": "2026-12-19T05:39:51.330117+00:00",
       "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657926.366168
+      "retry_after": 1797659691.330139
     },
     {
       "channel_id": "Guardians of Liberty",
       "post_id": "122198286290935135",
       "stage": "transient_processing",
       "reason": "Processing or publishing failed before a confirmation ID; retry after 15 minutes",
-      "checked_at": "2026-12-19T05:10:34.478535+00:00",
+      "checked_at": "2026-12-19T05:39:59.570935+00:00",
       "policy_signature": "c6efe068d93156f8",
-      "retry_after": 1797657934.478556
+      "retry_after": 1797659699.570958
+    },
+    {
+      "channel_id": "Guardians of Liberty",
+      "post_id": "122133588807277454",
+      "stage": "content_or_layout",
+      "reason": "Unknown source lettering or watermark overlaps the subject",
+      "checked_at": "2026-12-19T05:40:03.374990+00:00",
+      "policy_signature": "c6efe068d93156f8",
+      "retry_after": 1797702003.3750093
     }
   ]
 }
